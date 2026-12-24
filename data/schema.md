@@ -79,3 +79,10 @@
 concept 方位与概念 8 本，school 学校 6 本，home 家庭与日常 15 本，
 place 地点与出行 14 本，season 季节与节日 10 本，food 食物 3 本，
 daily 动作与运动 5 本，合计 98 本。
+
+## links（每本配套入口）
+
+- read_aloud_search，YouTube 搜索结果页，按「书名 Raz-Kids read aloud」生成，是搜索入口不是直链视频。
+- theme_song_search，YouTube 搜索结果页，按主题配的儿歌搜索词生成，九个主题各一句。
+- raz_kids，Raz-Kids 官方站，有订阅账号走官方音频。
+- 三个链接都由标题和主题规则生成，不逐本人工核验，不下载不转存任何音频视频文件。
