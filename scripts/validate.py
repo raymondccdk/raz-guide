@@ -23,6 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BOOKS = ROOT / "data" / "books.json"
 THEMES = ROOT / "data" / "themes.json"
+SCRIPTS = ROOT / "data" / "scripts.json"
 
 EXPECTED = 98
 
@@ -73,11 +74,35 @@ def main():
         if b.get("theme") not in themes:
             errors.append(f"{b.get('id')} 的 theme={b.get('theme')} 不在 themes.json 里")
 
+    # scripts.json 逐字稿校验
+    total_segments = 0
+    try:
+        scripts = json.loads(SCRIPTS.read_text(encoding="utf-8"))
+    except Exception as e:
+        scripts = None
+        errors.append(f"读不了 {SCRIPTS}：{e}")
+    if scripts is not None:
+        if len(scripts) != EXPECTED:
+            errors.append(f"scripts 本数应为 {EXPECTED}，实际 {len(scripts)}")
+        if [s.get("id") for s in scripts] != ids:
+            errors.append("scripts 的 id 与 books.json 不是一一对应")
+        for s in scripts:
+            for field in ("goal", "prep", "watch"):
+                if not (s.get(field) or "").strip():
+                    errors.append(f"{s.get('id')} 的 {field} 为空")
+            segs = s.get("script") or []
+            if len(segs) < 5:
+                errors.append(f"{s.get('id')} 的 script 只有 {len(segs)} 段，少于 5")
+            if any(not (ln or "").strip() for ln in segs):
+                errors.append(f"{s.get('id')} 的 script 里有空行")
+            total_segments += len(segs)
+
     total_words = sum(len(b.get("words") or []) for b in books)
     dist = Counter(b.get("theme") for b in books)
 
     print(f"books: {len(books)}")
     print(f"total word slots: {total_words}")
+    print(f"scripts: {len(scripts) if scripts else 0} 本，台词总段数 {total_segments}")
     print("theme distribution:")
     for key in sorted(dist):
         name = themes.get(key, {}).get("name_zh", "")
