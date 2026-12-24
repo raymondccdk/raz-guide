@@ -6,6 +6,8 @@
 
 点开就能用，不用装任何东西。克隆到本地的话，双击 `index.html` 一样。
 
+仓库地址：[github.com/raymondccdk/raz-guide](https://github.com/raymondccdk/raz-guide)
+
 ## 这是什么
 
 帮家长带孩子读 RAZ AA 级的陪读页。做这件事的就一个目的，让家长知道每本书怎么读，读的时候说什么、做什么，读完在生活里怎么再用一遍。不卖东西，不做选购推荐。
