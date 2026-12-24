@@ -1,0 +1,4929 @@
+[
+  {
+    "id": "AA-01",
+    "title": "The Zoo",
+    "title_zh": "动物园",
+    "theme": "animal",
+    "theme_zh": "动物与自然",
+    "tag": "动物园认兽",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "lion",
+        "zh": "狮子",
+        "tier": 1
+      },
+      {
+        "word": "tiger",
+        "zh": "老虎",
+        "tier": 1
+      },
+      {
+        "word": "bear",
+        "zh": "熊",
+        "tier": 1
+      },
+      {
+        "word": "wolf",
+        "zh": "狼",
+        "tier": 2
+      },
+      {
+        "word": "ape",
+        "zh": "猿",
+        "tier": 2
+      },
+      {
+        "word": "chimp",
+        "zh": "黑猩猩",
+        "tier": 2
+      },
+      {
+        "word": "snake",
+        "zh": "蛇",
+        "tier": 2
+      },
+      {
+        "word": "zebra",
+        "zh": "斑马",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-02",
+    "title": "Funny Cat",
+    "title_zh": "滑稽的猫",
+    "theme": "animal",
+    "theme_zh": "动物与自然",
+    "tag": "穿衣搞笑猫",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "funny",
+        "zh": "滑稽的",
+        "tier": 1
+      },
+      {
+        "word": "cat",
+        "zh": "猫",
+        "tier": 1
+      },
+      {
+        "word": "hat",
+        "zh": "帽子",
+        "tier": 1
+      },
+      {
+        "word": "shirt",
+        "zh": "衬衫",
+        "tier": 2
+      },
+      {
+        "word": "bow",
+        "zh": "蝴蝶结",
+        "tier": 2
+      },
+      {
+        "word": "tie",
+        "zh": "领带",
+        "tier": 2
+      },
+      {
+        "word": "pants",
+        "zh": "裤子",
+        "tier": 2
+      },
+      {
+        "word": "boots",
+        "zh": "靴子",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-03",
+    "title": "The City",
+    "title_zh": "城市",
+    "theme": "place",
+    "theme_zh": "地点与出行",
+    "tag": "城市大指认",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "buildings",
+        "zh": "建筑",
+        "tier": 1
+      },
+      {
+        "word": "buses",
+        "zh": "公交车",
+        "tier": 1
+      },
+      {
+        "word": "cars",
+        "zh": "汽车",
+        "tier": 1
+      },
+      {
+        "word": "noise",
+        "zh": "噪音",
+        "tier": 2
+      },
+      {
+        "word": "park",
+        "zh": "公园",
+        "tier": 2
+      },
+      {
+        "word": "people",
+        "zh": "人们",
+        "tier": 2
+      },
+      {
+        "word": "stores",
+        "zh": "商店",
+        "tier": 2
+      },
+      {
+        "word": "streets",
+        "zh": "街道",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-04",
+    "title": "Go, Go, Go",
+    "title_zh": "出发啦",
+    "theme": "daily",
+    "theme_zh": "动作与运动",
+    "tag": "动物齐出发",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "animals",
+        "zh": "动物",
+        "tier": 1
+      },
+      {
+        "word": "birds",
+        "zh": "鸟",
+        "tier": 1
+      },
+      {
+        "word": "cats",
+        "zh": "猫",
+        "tier": 1
+      },
+      {
+        "word": "cows",
+        "zh": "牛",
+        "tier": 2
+      },
+      {
+        "word": "dogs",
+        "zh": "狗",
+        "tier": 2
+      },
+      {
+        "word": "ducks",
+        "zh": "鸭子",
+        "tier": 2
+      },
+      {
+        "word": "go",
+        "zh": "出发",
+        "tier": 2
+      },
+      {
+        "word": "goats",
+        "zh": "山羊",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-05",
+    "title": "My Family",
+    "title_zh": "我的家人",
+    "theme": "home",
+    "theme_zh": "家庭与日常",
+    "tag": "全家福认人",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "brother",
+        "zh": "哥哥/弟弟",
+        "tier": 1
+      },
+      {
+        "word": "father",
+        "zh": "爸爸",
+        "tier": 1
+      },
+      {
+        "word": "grandfather",
+        "zh": "爷爷",
+        "tier": 1
+      },
+      {
+        "word": "grandmother",
+        "zh": "奶奶",
+        "tier": 2
+      },
+      {
+        "word": "me",
+        "zh": "我",
+        "tier": 2
+      },
+      {
+        "word": "mother",
+        "zh": "妈妈",
+        "tier": 2
+      },
+      {
+        "word": "sister",
+        "zh": "姐姐/妹妹",
+        "tier": 2
+      }
+    ],
+    "word_count": 7
+  },
+  {
+    "id": "AA-06",
+    "title": "Big",
+    "title_zh": "大",
+    "theme": "concept",
+    "theme_zh": "方位与概念",
+    "tag": "比大小",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "big",
+        "zh": "大",
+        "tier": 1
+      },
+      {
+        "word": "bus",
+        "zh": "公交车",
+        "tier": 1
+      },
+      {
+        "word": "car",
+        "zh": "小汽车",
+        "tier": 1
+      },
+      {
+        "word": "dinosaur",
+        "zh": "恐龙",
+        "tier": 2
+      },
+      {
+        "word": "dog",
+        "zh": "狗",
+        "tier": 2
+      },
+      {
+        "word": "elephant",
+        "zh": "大象",
+        "tier": 2
+      },
+      {
+        "word": "house",
+        "zh": "房子",
+        "tier": 2
+      },
+      {
+        "word": "plane",
+        "zh": "飞机",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-07",
+    "title": "Little",
+    "title_zh": "小",
+    "theme": "concept",
+    "theme_zh": "方位与概念",
+    "tag": "大小对照",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "baby",
+        "zh": "宝宝",
+        "tier": 1
+      },
+      {
+        "word": "bug",
+        "zh": "虫子",
+        "tier": 1
+      },
+      {
+        "word": "car",
+        "zh": "小汽车",
+        "tier": 1
+      },
+      {
+        "word": "dog",
+        "zh": "狗",
+        "tier": 2
+      },
+      {
+        "word": "house",
+        "zh": "房子",
+        "tier": 2
+      },
+      {
+        "word": "little",
+        "zh": "小",
+        "tier": 2
+      },
+      {
+        "word": "mouse",
+        "zh": "老鼠",
+        "tier": 2
+      },
+      {
+        "word": "plane",
+        "zh": "飞机",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-08",
+    "title": "Summer",
+    "title_zh": "夏天",
+    "theme": "season",
+    "theme_zh": "季节与节日",
+    "tag": "夏日玩水",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "ball",
+        "zh": "球",
+        "tier": 1
+      },
+      {
+        "word": "beach",
+        "zh": "沙滩",
+        "tier": 1
+      },
+      {
+        "word": "flowers",
+        "zh": "花",
+        "tier": 1
+      },
+      {
+        "word": "garden",
+        "zh": "花园",
+        "tier": 2
+      },
+      {
+        "word": "rain",
+        "zh": "雨",
+        "tier": 2
+      },
+      {
+        "word": "sunshine",
+        "zh": "阳光",
+        "tier": 2
+      },
+      {
+        "word": "swimsuit",
+        "zh": "泳衣",
+        "tier": 2
+      }
+    ],
+    "word_count": 7
+  },
+  {
+    "id": "AA-09",
+    "title": "Winter",
+    "title_zh": "冬天",
+    "theme": "season",
+    "theme_zh": "季节与节日",
+    "tag": "雪天穿暖",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "coat",
+        "zh": "外套",
+        "tier": 1
+      },
+      {
+        "word": "fire",
+        "zh": "火",
+        "tier": 1
+      },
+      {
+        "word": "ice skates",
+        "zh": "",
+        "tier": 1
+      },
+      {
+        "word": "mittens",
+        "zh": "连指手套",
+        "tier": 2
+      },
+      {
+        "word": "sled",
+        "zh": "雪橇",
+        "tier": 2
+      },
+      {
+        "word": "snow",
+        "zh": "雪",
+        "tier": 2
+      },
+      {
+        "word": "snowman",
+        "zh": "雪人",
+        "tier": 2
+      }
+    ],
+    "word_count": 7
+  },
+  {
+    "id": "AA-10",
+    "title": "The Trip",
+    "title_zh": "旅行",
+    "theme": "place",
+    "theme_zh": "地点与出行",
+    "tag": "收拾行李",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "book",
+        "zh": "书",
+        "tier": 1
+      },
+      {
+        "word": "car",
+        "zh": "小汽车",
+        "tier": 1
+      },
+      {
+        "word": "clothes",
+        "zh": "衣服",
+        "tier": 1
+      },
+      {
+        "word": "dog",
+        "zh": "狗",
+        "tier": 2
+      },
+      {
+        "word": "grandparents",
+        "zh": "祖辈",
+        "tier": 2
+      },
+      {
+        "word": "map",
+        "zh": "地图",
+        "tier": 2
+      },
+      {
+        "word": "seat belt",
+        "zh": "",
+        "tier": 2
+      },
+      {
+        "word": "suitcase",
+        "zh": "行李箱",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-11",
+    "title": "Pasta!",
+    "title_zh": "意大利面",
+    "theme": "food",
+    "theme_zh": "食物",
+    "tag": "面条形状",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "curly",
+        "zh": "卷的",
+        "tier": 1
+      },
+      {
+        "word": "green",
+        "zh": "绿色",
+        "tier": 1
+      },
+      {
+        "word": "long",
+        "zh": "长的",
+        "tier": 1
+      },
+      {
+        "word": "pasta",
+        "zh": "意大利面",
+        "tier": 2
+      },
+      {
+        "word": "red",
+        "zh": "红色",
+        "tier": 2
+      },
+      {
+        "word": "short",
+        "zh": "短的",
+        "tier": 2
+      },
+      {
+        "word": "thin",
+        "zh": "薄的",
+        "tier": 2
+      },
+      {
+        "word": "wide",
+        "zh": "宽的",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-12",
+    "title": "Counting Bugs",
+    "title_zh": "数虫子",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "边数边找虫",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "bugs",
+        "zh": "虫子",
+        "tier": 1
+      },
+      {
+        "word": "five",
+        "zh": "五",
+        "tier": 1
+      },
+      {
+        "word": "four",
+        "zh": "四",
+        "tier": 1
+      },
+      {
+        "word": "many",
+        "zh": "许多",
+        "tier": 2
+      },
+      {
+        "word": "one",
+        "zh": "一",
+        "tier": 2
+      },
+      {
+        "word": "seven",
+        "zh": "七",
+        "tier": 2
+      },
+      {
+        "word": "six",
+        "zh": "六",
+        "tier": 2
+      },
+      {
+        "word": "three",
+        "zh": "三",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-13",
+    "title": "The Supermarket",
+    "title_zh": "超市",
+    "theme": "place",
+    "theme_zh": "地点与出行",
+    "tag": "超市采购",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "bread",
+        "zh": "面包",
+        "tier": 1
+      },
+      {
+        "word": "carts",
+        "zh": "推车",
+        "tier": 1
+      },
+      {
+        "word": "cereal",
+        "zh": "麦片",
+        "tier": 1
+      },
+      {
+        "word": "eggs",
+        "zh": "鸡蛋",
+        "tier": 2
+      },
+      {
+        "word": "fruits",
+        "zh": "水果",
+        "tier": 2
+      },
+      {
+        "word": "meat",
+        "zh": "肉",
+        "tier": 2
+      },
+      {
+        "word": "vegetables",
+        "zh": "蔬菜",
+        "tier": 2
+      }
+    ],
+    "word_count": 7
+  },
+  {
+    "id": "AA-14",
+    "title": "Pets",
+    "title_zh": "宠物",
+    "theme": "animal",
+    "theme_zh": "动物与自然",
+    "tag": "宠物全家桶",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "bird",
+        "zh": "鸟",
+        "tier": 1
+      },
+      {
+        "word": "bunny",
+        "zh": "小兔子",
+        "tier": 1
+      },
+      {
+        "word": "cat",
+        "zh": "猫",
+        "tier": 1
+      },
+      {
+        "word": "dog",
+        "zh": "狗",
+        "tier": 2
+      },
+      {
+        "word": "goldfish",
+        "zh": "金鱼",
+        "tier": 2
+      },
+      {
+        "word": "hamster",
+        "zh": "仓鼠",
+        "tier": 2
+      },
+      {
+        "word": "mouse",
+        "zh": "老鼠",
+        "tier": 2
+      },
+      {
+        "word": "turtle",
+        "zh": "乌龟",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-15",
+    "title": "Fido Gets Dressed",
+    "title_zh": "Fido 穿衣服",
+    "theme": "home",
+    "theme_zh": "家庭与日常",
+    "tag": "狗狗变装",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "boots",
+        "zh": "靴子",
+        "tier": 1
+      },
+      {
+        "word": "cape",
+        "zh": "披风",
+        "tier": 1
+      },
+      {
+        "word": "mask",
+        "zh": "面具",
+        "tier": 1
+      },
+      {
+        "word": "scarf",
+        "zh": "围巾",
+        "tier": 2
+      },
+      {
+        "word": "sunglasses",
+        "zh": "太阳镜",
+        "tier": 2
+      },
+      {
+        "word": "sweater",
+        "zh": "毛衣",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-16",
+    "title": "Over",
+    "title_zh": "越过",
+    "theme": "concept",
+    "theme_zh": "方位与概念",
+    "tag": "从上面过",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "ball",
+        "zh": "球",
+        "tier": 1
+      },
+      {
+        "word": "bat",
+        "zh": "蝙蝠",
+        "tier": 1
+      },
+      {
+        "word": "bike",
+        "zh": "自行车",
+        "tier": 1
+      },
+      {
+        "word": "cat",
+        "zh": "猫",
+        "tier": 2
+      },
+      {
+        "word": "doll",
+        "zh": "娃娃",
+        "tier": 2
+      },
+      {
+        "word": "hole",
+        "zh": "洞",
+        "tier": 2
+      },
+      {
+        "word": "log",
+        "zh": "木头",
+        "tier": 2
+      },
+      {
+        "word": "pot",
+        "zh": "锅",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-17",
+    "title": "The Classroom",
+    "title_zh": "教室",
+    "theme": "school",
+    "theme_zh": "学校",
+    "tag": "教室找文具",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "backpack",
+        "zh": "书包",
+        "tier": 1
+      },
+      {
+        "word": "book",
+        "zh": "书",
+        "tier": 1
+      },
+      {
+        "word": "chair",
+        "zh": "椅子",
+        "tier": 1
+      },
+      {
+        "word": "desk",
+        "zh": "书桌",
+        "tier": 2
+      },
+      {
+        "word": "eraser",
+        "zh": "橡皮",
+        "tier": 2
+      },
+      {
+        "word": "paper",
+        "zh": "纸",
+        "tier": 2
+      },
+      {
+        "word": "pencil",
+        "zh": "铅笔",
+        "tier": 2
+      }
+    ],
+    "word_count": 7
+  },
+  {
+    "id": "AA-18",
+    "title": "We Build",
+    "title_zh": "我们来建造",
+    "theme": "daily",
+    "theme_zh": "动作与运动",
+    "tag": "工具动手做",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "draw",
+        "zh": "画画",
+        "tier": 1
+      },
+      {
+        "word": "drill",
+        "zh": "钻",
+        "tier": 1
+      },
+      {
+        "word": "glue",
+        "zh": "胶水",
+        "tier": 1
+      },
+      {
+        "word": "hammer",
+        "zh": "锤子",
+        "tier": 2
+      },
+      {
+        "word": "hang",
+        "zh": "挂",
+        "tier": 2
+      },
+      {
+        "word": "paint",
+        "zh": "颜料",
+        "tier": 2
+      },
+      {
+        "word": "sand",
+        "zh": "沙子",
+        "tier": 2
+      },
+      {
+        "word": "saw",
+        "zh": "锯子",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-19",
+    "title": "Show Some Love",
+    "title_zh": "表达爱",
+    "theme": "home",
+    "theme_zh": "家庭与日常",
+    "tag": "爱的动作",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "card",
+        "zh": "卡片",
+        "tier": 1
+      },
+      {
+        "word": "gift",
+        "zh": "礼物",
+        "tier": 1
+      },
+      {
+        "word": "hand",
+        "zh": "手",
+        "tier": 1
+      },
+      {
+        "word": "hug",
+        "zh": "拥抱",
+        "tier": 2
+      },
+      {
+        "word": "kiss",
+        "zh": "亲吻",
+        "tier": 2
+      },
+      {
+        "word": "lick",
+        "zh": "舔",
+        "tier": 2
+      },
+      {
+        "word": "pat",
+        "zh": "轻拍",
+        "tier": 2
+      },
+      {
+        "word": "smile",
+        "zh": "微笑",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-20",
+    "title": "Play Ball!",
+    "title_zh": "玩球",
+    "theme": "daily",
+    "theme_zh": "动作与运动",
+    "tag": "球类大集合",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "ball",
+        "zh": "球",
+        "tier": 1
+      },
+      {
+        "word": "baseball",
+        "zh": "棒球",
+        "tier": 1
+      },
+      {
+        "word": "basketball",
+        "zh": "篮球",
+        "tier": 1
+      },
+      {
+        "word": "football",
+        "zh": "足球",
+        "tier": 2
+      },
+      {
+        "word": "golf",
+        "zh": "高尔夫",
+        "tier": 2
+      },
+      {
+        "word": "soccer",
+        "zh": "足球",
+        "tier": 2
+      },
+      {
+        "word": "tennis",
+        "zh": "网球",
+        "tier": 2
+      },
+      {
+        "word": "volleyball",
+        "zh": "排球",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-21",
+    "title": "The Chicken",
+    "title_zh": "小鸡",
+    "theme": "animal",
+    "theme_zh": "动物与自然",
+    "tag": "小鸡身体",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "beak",
+        "zh": "鸟嘴",
+        "tier": 1
+      },
+      {
+        "word": "chicken",
+        "zh": "鸡",
+        "tier": 1
+      },
+      {
+        "word": "egg",
+        "zh": "鸡蛋",
+        "tier": 1
+      },
+      {
+        "word": "feathers",
+        "zh": "羽毛",
+        "tier": 2
+      },
+      {
+        "word": "feet",
+        "zh": "脚",
+        "tier": 2
+      },
+      {
+        "word": "legs",
+        "zh": "腿",
+        "tier": 2
+      },
+      {
+        "word": "tail",
+        "zh": "尾巴",
+        "tier": 2
+      },
+      {
+        "word": "wings",
+        "zh": "翅膀",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-22",
+    "title": "The School",
+    "title_zh": "学校",
+    "theme": "school",
+    "theme_zh": "学校",
+    "tag": "学校房间 tour",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "art",
+        "zh": "美术",
+        "tier": 1
+      },
+      {
+        "word": "gym",
+        "zh": "体育馆",
+        "tier": 1
+      },
+      {
+        "word": "library",
+        "zh": "图书馆",
+        "tier": 1
+      },
+      {
+        "word": "lunchroom",
+        "zh": "午餐厅",
+        "tier": 2
+      },
+      {
+        "word": "music",
+        "zh": "音乐",
+        "tier": 2
+      },
+      {
+        "word": "playground",
+        "zh": "游乐场",
+        "tier": 2
+      },
+      {
+        "word": "room",
+        "zh": "房间",
+        "tier": 2
+      }
+    ],
+    "word_count": 7
+  },
+  {
+    "id": "AA-23",
+    "title": "Rainforest Animals",
+    "title_zh": "雨林动物",
+    "theme": "animal",
+    "theme_zh": "动物与自然",
+    "tag": "雨林探险",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "beetle",
+        "zh": "甲虫",
+        "tier": 1
+      },
+      {
+        "word": "butterfly",
+        "zh": "蝴蝶",
+        "tier": 1
+      },
+      {
+        "word": "monkey",
+        "zh": "猴子",
+        "tier": 1
+      },
+      {
+        "word": "parrot",
+        "zh": "鹦鹉",
+        "tier": 2
+      },
+      {
+        "word": "rainforest",
+        "zh": "雨林",
+        "tier": 2
+      },
+      {
+        "word": "snake",
+        "zh": "蛇",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-24",
+    "title": "Summer Picnics",
+    "title_zh": "夏日野餐",
+    "theme": "season",
+    "theme_zh": "季节与节日",
+    "tag": "草地野餐",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "cups",
+        "zh": "杯子",
+        "tier": 1
+      },
+      {
+        "word": "foods",
+        "zh": "食物",
+        "tier": 1
+      },
+      {
+        "word": "hats",
+        "zh": "帽子",
+        "tier": 1
+      },
+      {
+        "word": "picnics",
+        "zh": "野餐",
+        "tier": 2
+      },
+      {
+        "word": "plates",
+        "zh": "盘子",
+        "tier": 2
+      },
+      {
+        "word": "shoes",
+        "zh": "鞋",
+        "tier": 2
+      },
+      {
+        "word": "sun",
+        "zh": "太阳",
+        "tier": 2
+      }
+    ],
+    "word_count": 7
+  },
+  {
+    "id": "AA-25",
+    "title": "Counting Letters",
+    "title_zh": "数字母",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "字母里藏数字",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "letter",
+        "zh": "字母",
+        "tier": 1
+      },
+      {
+        "word": "word",
+        "zh": "单词",
+        "tier": 1
+      },
+      {
+        "word": "one",
+        "zh": "一",
+        "tier": 1
+      },
+      {
+        "word": "two",
+        "zh": "二",
+        "tier": 2
+      },
+      {
+        "word": "three",
+        "zh": "三",
+        "tier": 2
+      },
+      {
+        "word": "four",
+        "zh": "四",
+        "tier": 2
+      },
+      {
+        "word": "five",
+        "zh": "五",
+        "tier": 2
+      },
+      {
+        "word": "six",
+        "zh": "六",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-26",
+    "title": "Jump Over",
+    "title_zh": "跳过去",
+    "theme": "daily",
+    "theme_zh": "动作与运动",
+    "tag": "轮流跳过",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "cat",
+        "zh": "猫",
+        "tier": 1
+      },
+      {
+        "word": "cow",
+        "zh": "牛",
+        "tier": 1
+      },
+      {
+        "word": "deer",
+        "zh": "鹿",
+        "tier": 1
+      },
+      {
+        "word": "fox",
+        "zh": "狐狸",
+        "tier": 2
+      },
+      {
+        "word": "girl",
+        "zh": "女孩",
+        "tier": 2
+      },
+      {
+        "word": "goat",
+        "zh": "山羊",
+        "tier": 2
+      },
+      {
+        "word": "horse",
+        "zh": "马",
+        "tier": 2
+      },
+      {
+        "word": "jumps",
+        "zh": "跳",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-27",
+    "title": "Toys",
+    "title_zh": "玩具",
+    "theme": "home",
+    "theme_zh": "家庭与日常",
+    "tag": "玩具箱翻牌",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "bear",
+        "zh": "熊",
+        "tier": 1
+      },
+      {
+        "word": "blocks",
+        "zh": "积木",
+        "tier": 1
+      },
+      {
+        "word": "drum",
+        "zh": "鼓",
+        "tier": 1
+      },
+      {
+        "word": "kite",
+        "zh": "风筝",
+        "tier": 2
+      },
+      {
+        "word": "paint",
+        "zh": "颜料",
+        "tier": 2
+      },
+      {
+        "word": "plane",
+        "zh": "飞机",
+        "tier": 2
+      },
+      {
+        "word": "robot",
+        "zh": "机器人",
+        "tier": 2
+      },
+      {
+        "word": "wagon",
+        "zh": "小推车",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-28",
+    "title": "Farm Animals",
+    "title_zh": "农场动物",
+    "theme": "animal",
+    "theme_zh": "动物与自然",
+    "tag": "农场叫声",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "chicken",
+        "zh": "鸡",
+        "tier": 1
+      },
+      {
+        "word": "cow",
+        "zh": "牛",
+        "tier": 1
+      },
+      {
+        "word": "dog",
+        "zh": "狗",
+        "tier": 1
+      },
+      {
+        "word": "duck",
+        "zh": "鸭子",
+        "tier": 2
+      },
+      {
+        "word": "goat",
+        "zh": "山羊",
+        "tier": 2
+      },
+      {
+        "word": "pig",
+        "zh": "猪",
+        "tier": 2
+      },
+      {
+        "word": "sheep",
+        "zh": "绵羊",
+        "tier": 2
+      }
+    ],
+    "word_count": 7
+  },
+  {
+    "id": "AA-29",
+    "title": "In",
+    "title_zh": "在里面",
+    "theme": "concept",
+    "theme_zh": "方位与概念",
+    "tag": "钻进去",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "bathtub",
+        "zh": "浴缸",
+        "tier": 1
+      },
+      {
+        "word": "boat",
+        "zh": "船",
+        "tier": 1
+      },
+      {
+        "word": "car",
+        "zh": "小汽车",
+        "tier": 1
+      },
+      {
+        "word": "grass",
+        "zh": "草地",
+        "tier": 2
+      },
+      {
+        "word": "house",
+        "zh": "房子",
+        "tier": 2
+      },
+      {
+        "word": "in",
+        "zh": "在里面",
+        "tier": 2
+      },
+      {
+        "word": "mud",
+        "zh": "泥巴",
+        "tier": 2
+      },
+      {
+        "word": "wagon",
+        "zh": "小推车",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-30",
+    "title": "Out",
+    "title_zh": "在外面",
+    "theme": "concept",
+    "theme_zh": "方位与概念",
+    "tag": "跑出来",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "bathtub",
+        "zh": "浴缸",
+        "tier": 1
+      },
+      {
+        "word": "boat",
+        "zh": "船",
+        "tier": 1
+      },
+      {
+        "word": "car",
+        "zh": "小汽车",
+        "tier": 1
+      },
+      {
+        "word": "grass",
+        "zh": "草地",
+        "tier": 2
+      },
+      {
+        "word": "house",
+        "zh": "房子",
+        "tier": 2
+      },
+      {
+        "word": "mud",
+        "zh": "泥巴",
+        "tier": 2
+      },
+      {
+        "word": "out",
+        "zh": "在外面",
+        "tier": 2
+      },
+      {
+        "word": "wagon",
+        "zh": "小推车",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-31",
+    "title": "Spring",
+    "title_zh": "春天",
+    "theme": "season",
+    "theme_zh": "季节与节日",
+    "tag": "春日新绿",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "ball",
+        "zh": "球",
+        "tier": 1
+      },
+      {
+        "word": "bikes",
+        "zh": "自行车",
+        "tier": 1
+      },
+      {
+        "word": "birds",
+        "zh": "鸟",
+        "tier": 1
+      },
+      {
+        "word": "bunny",
+        "zh": "小兔子",
+        "tier": 2
+      },
+      {
+        "word": "flowers",
+        "zh": "花",
+        "tier": 2
+      },
+      {
+        "word": "rain",
+        "zh": "雨",
+        "tier": 2
+      },
+      {
+        "word": "rainbow",
+        "zh": "彩虹",
+        "tier": 2
+      }
+    ],
+    "word_count": 7
+  },
+  {
+    "id": "AA-32",
+    "title": "One Insect",
+    "title_zh": "一只昆虫",
+    "theme": "animal",
+    "theme_zh": "动物与自然",
+    "tag": "昆虫数腿",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "body",
+        "zh": "身体",
+        "tier": 1
+      },
+      {
+        "word": "head",
+        "zh": "头",
+        "tier": 1
+      },
+      {
+        "word": "legs",
+        "zh": "腿",
+        "tier": 1
+      },
+      {
+        "word": "one",
+        "zh": "一",
+        "tier": 2
+      },
+      {
+        "word": "two",
+        "zh": "二",
+        "tier": 2
+      },
+      {
+        "word": "three",
+        "zh": "三",
+        "tier": 2
+      },
+      {
+        "word": "four",
+        "zh": "四",
+        "tier": 2
+      },
+      {
+        "word": "five",
+        "zh": "五",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-33",
+    "title": "Picking Apples",
+    "title_zh": "摘苹果",
+    "theme": "food",
+    "theme_zh": "食物",
+    "tag": "爬梯摘果",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "apples",
+        "zh": "苹果",
+        "tier": 1
+      },
+      {
+        "word": "basket",
+        "zh": "篮子",
+        "tier": 1
+      },
+      {
+        "word": "farmer",
+        "zh": "农民",
+        "tier": 1
+      },
+      {
+        "word": "friends",
+        "zh": "朋友们",
+        "tier": 2
+      },
+      {
+        "word": "ladder",
+        "zh": "梯子",
+        "tier": 2
+      },
+      {
+        "word": "tractor",
+        "zh": "拖拉机",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-34",
+    "title": "Plains Animals",
+    "title_zh": "草原动物",
+    "theme": "animal",
+    "theme_zh": "动物与自然",
+    "tag": "草原望远镜",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "crocodile",
+        "zh": "鳄鱼",
+        "tier": 1
+      },
+      {
+        "word": "elephant",
+        "zh": "大象",
+        "tier": 1
+      },
+      {
+        "word": "giraffe",
+        "zh": "长颈鹿",
+        "tier": 1
+      },
+      {
+        "word": "ostrich",
+        "zh": "鸵鸟",
+        "tier": 2
+      },
+      {
+        "word": "plains",
+        "zh": "草原",
+        "tier": 2
+      },
+      {
+        "word": "zebra",
+        "zh": "斑马",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-35",
+    "title": "The Playground",
+    "title_zh": "游乐场",
+    "theme": "place",
+    "theme_zh": "地点与出行",
+    "tag": "游乐场打卡",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "bridge",
+        "zh": "桥",
+        "tier": 1
+      },
+      {
+        "word": "gate",
+        "zh": "大门",
+        "tier": 1
+      },
+      {
+        "word": "ladder",
+        "zh": "梯子",
+        "tier": 1
+      },
+      {
+        "word": "slide",
+        "zh": "滑梯",
+        "tier": 2
+      },
+      {
+        "word": "swing",
+        "zh": "秋千",
+        "tier": 2
+      },
+      {
+        "word": "wheel",
+        "zh": "轮子",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-36",
+    "title": "These Birds",
+    "title_zh": "这些鸟",
+    "theme": "animal",
+    "theme_zh": "动物与自然",
+    "tag": "鸟类图鉴",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "birds",
+        "zh": "鸟",
+        "tier": 1
+      },
+      {
+        "word": "crows",
+        "zh": "乌鸦",
+        "tier": 1
+      },
+      {
+        "word": "doves",
+        "zh": "鸽子",
+        "tier": 1
+      },
+      {
+        "word": "eagles",
+        "zh": "鹰",
+        "tier": 2
+      },
+      {
+        "word": "geese",
+        "zh": "鹅",
+        "tier": 2
+      },
+      {
+        "word": "hawks",
+        "zh": "鹰",
+        "tier": 2
+      },
+      {
+        "word": "owls",
+        "zh": "猫头鹰",
+        "tier": 2
+      },
+      {
+        "word": "turkeys",
+        "zh": "火鸡",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-37",
+    "title": "The Ocean",
+    "title_zh": "海洋",
+    "theme": "animal",
+    "theme_zh": "动物与自然",
+    "tag": "海底指认",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "coral",
+        "zh": "珊瑚",
+        "tier": 1
+      },
+      {
+        "word": "crab",
+        "zh": "螃蟹",
+        "tier": 1
+      },
+      {
+        "word": "ocean",
+        "zh": "海洋",
+        "tier": 1
+      },
+      {
+        "word": "sand",
+        "zh": "沙子",
+        "tier": 2
+      },
+      {
+        "word": "seaweed",
+        "zh": "海藻",
+        "tier": 2
+      },
+      {
+        "word": "starfish",
+        "zh": "海星",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-38",
+    "title": "The Plant",
+    "title_zh": "植物",
+    "theme": "animal",
+    "theme_zh": "动物与自然",
+    "tag": "种下一颗籽",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "dirt",
+        "zh": "泥土",
+        "tier": 1
+      },
+      {
+        "word": "hole",
+        "zh": "洞",
+        "tier": 1
+      },
+      {
+        "word": "plant",
+        "zh": "植物",
+        "tier": 1
+      },
+      {
+        "word": "rain",
+        "zh": "雨",
+        "tier": 2
+      },
+      {
+        "word": "seed",
+        "zh": "种子",
+        "tier": 2
+      },
+      {
+        "word": "shovel",
+        "zh": "铲子",
+        "tier": 2
+      },
+      {
+        "word": "sunshine",
+        "zh": "阳光",
+        "tier": 2
+      }
+    ],
+    "word_count": 7
+  },
+  {
+    "id": "AA-39",
+    "title": "The Coast",
+    "title_zh": "海岸",
+    "theme": "place",
+    "theme_zh": "地点与出行",
+    "tag": "海岸看灯塔",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "beach",
+        "zh": "沙滩",
+        "tier": 1
+      },
+      {
+        "word": "birds",
+        "zh": "鸟",
+        "tier": 1
+      },
+      {
+        "word": "cliff",
+        "zh": "悬崖",
+        "tier": 1
+      },
+      {
+        "word": "coast",
+        "zh": "海岸",
+        "tier": 2
+      },
+      {
+        "word": "lighthouse",
+        "zh": "灯塔",
+        "tier": 2
+      },
+      {
+        "word": "ocean",
+        "zh": "海洋",
+        "tier": 2
+      },
+      {
+        "word": "rocks",
+        "zh": "岩石",
+        "tier": 2
+      },
+      {
+        "word": "waves",
+        "zh": "波浪",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-40",
+    "title": "City Street",
+    "title_zh": "城市街道",
+    "theme": "place",
+    "theme_zh": "地点与出行",
+    "tag": "过马路指认",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "buildings",
+        "zh": "建筑",
+        "tier": 1
+      },
+      {
+        "word": "bus",
+        "zh": "公交车",
+        "tier": 1
+      },
+      {
+        "word": "city",
+        "zh": "城市",
+        "tier": 1
+      },
+      {
+        "word": "food",
+        "zh": "食物",
+        "tier": 2
+      },
+      {
+        "word": "people",
+        "zh": "人们",
+        "tier": 2
+      },
+      {
+        "word": "sidewalk",
+        "zh": "人行道",
+        "tier": 2
+      },
+      {
+        "word": "steps",
+        "zh": "台阶",
+        "tier": 2
+      },
+      {
+        "word": "taxi",
+        "zh": "出租车",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-41",
+    "title": "It Is Fall",
+    "title_zh": "秋天到了",
+    "theme": "season",
+    "theme_zh": "季节与节日",
+    "tag": "秋叶南瓜",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "acorn",
+        "zh": "橡子",
+        "tier": 1
+      },
+      {
+        "word": "apple",
+        "zh": "苹果",
+        "tier": 1
+      },
+      {
+        "word": "corn",
+        "zh": "玉米",
+        "tier": 1
+      },
+      {
+        "word": "jacket",
+        "zh": "夹克",
+        "tier": 2
+      },
+      {
+        "word": "leaf",
+        "zh": "叶子",
+        "tier": 2
+      },
+      {
+        "word": "moon",
+        "zh": "月亮",
+        "tier": 2
+      },
+      {
+        "word": "pumpkin",
+        "zh": "南瓜",
+        "tier": 2
+      },
+      {
+        "word": "rake",
+        "zh": "耙子",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-42",
+    "title": "Off",
+    "title_zh": "离开",
+    "theme": "concept",
+    "theme_zh": "方位与概念",
+    "tag": "下来关掉",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "chair",
+        "zh": "椅子",
+        "tier": 1
+      },
+      {
+        "word": "computer",
+        "zh": "电脑",
+        "tier": 1
+      },
+      {
+        "word": "couch",
+        "zh": "沙发",
+        "tier": 1
+      },
+      {
+        "word": "off",
+        "zh": "离开",
+        "tier": 2
+      },
+      {
+        "word": "step",
+        "zh": "台阶",
+        "tier": 2
+      },
+      {
+        "word": "towel",
+        "zh": "毛巾",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-43",
+    "title": "On",
+    "title_zh": "在上面",
+    "theme": "concept",
+    "theme_zh": "方位与概念",
+    "tag": "爬上去",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "airplane",
+        "zh": "飞机",
+        "tier": 1
+      },
+      {
+        "word": "bed",
+        "zh": "床",
+        "tier": 1
+      },
+      {
+        "word": "bike",
+        "zh": "自行车",
+        "tier": 1
+      },
+      {
+        "word": "fence",
+        "zh": "栅栏",
+        "tier": 2
+      },
+      {
+        "word": "house",
+        "zh": "房子",
+        "tier": 2
+      },
+      {
+        "word": "on",
+        "zh": "在上面",
+        "tier": 2
+      },
+      {
+        "word": "skates",
+        "zh": "冰鞋",
+        "tier": 2
+      },
+      {
+        "word": "swing",
+        "zh": "秋千",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-44",
+    "title": "The Garden",
+    "title_zh": "花园",
+    "theme": "home",
+    "theme_zh": "家庭与日常",
+    "tag": "菜园收获",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "beans",
+        "zh": "豆子",
+        "tier": 1
+      },
+      {
+        "word": "corn",
+        "zh": "玉米",
+        "tier": 1
+      },
+      {
+        "word": "garden",
+        "zh": "花园",
+        "tier": 1
+      },
+      {
+        "word": "melons",
+        "zh": "瓜",
+        "tier": 2
+      },
+      {
+        "word": "onions",
+        "zh": "洋葱",
+        "tier": 2
+      },
+      {
+        "word": "peas",
+        "zh": "豌豆",
+        "tier": 2
+      },
+      {
+        "word": "potatoes",
+        "zh": "土豆",
+        "tier": 2
+      },
+      {
+        "word": "tomatoes",
+        "zh": "番茄",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-45",
+    "title": "Under",
+    "title_zh": "在下面",
+    "theme": "concept",
+    "theme_zh": "方位与概念",
+    "tag": "躲猫猫方位",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "bed",
+        "zh": "床",
+        "tier": 1
+      },
+      {
+        "word": "chair",
+        "zh": "椅子",
+        "tier": 1
+      },
+      {
+        "word": "desk",
+        "zh": "书桌",
+        "tier": 1
+      },
+      {
+        "word": "pillow",
+        "zh": "枕头",
+        "tier": 2
+      },
+      {
+        "word": "swing",
+        "zh": "秋千",
+        "tier": 2
+      },
+      {
+        "word": "table",
+        "zh": "桌子",
+        "tier": 2
+      },
+      {
+        "word": "tree",
+        "zh": "树",
+        "tier": 2
+      },
+      {
+        "word": "umbrella",
+        "zh": "雨伞",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-46",
+    "title": "The Backyard",
+    "title_zh": "后院",
+    "theme": "home",
+    "theme_zh": "家庭与日常",
+    "tag": "后院玩耍",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "backyard",
+        "zh": "后院",
+        "tier": 1
+      },
+      {
+        "word": "ball",
+        "zh": "球",
+        "tier": 1
+      },
+      {
+        "word": "dog",
+        "zh": "狗",
+        "tier": 1
+      },
+      {
+        "word": "fence",
+        "zh": "栅栏",
+        "tier": 2
+      },
+      {
+        "word": "flower",
+        "zh": "花",
+        "tier": 2
+      },
+      {
+        "word": "hose",
+        "zh": "水管",
+        "tier": 2
+      },
+      {
+        "word": "swing",
+        "zh": "秋千",
+        "tier": 2
+      },
+      {
+        "word": "tree",
+        "zh": "树",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-47",
+    "title": "Water",
+    "title_zh": "水",
+    "theme": "animal",
+    "theme_zh": "动物与自然",
+    "tag": "水的样子",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "ice",
+        "zh": "冰",
+        "tier": 1
+      },
+      {
+        "word": "lake",
+        "zh": "湖",
+        "tier": 1
+      },
+      {
+        "word": "ocean",
+        "zh": "海洋",
+        "tier": 1
+      },
+      {
+        "word": "rain",
+        "zh": "雨",
+        "tier": 2
+      },
+      {
+        "word": "river",
+        "zh": "河",
+        "tier": 2
+      },
+      {
+        "word": "snow",
+        "zh": "雪",
+        "tier": 2
+      },
+      {
+        "word": "water",
+        "zh": "水",
+        "tier": 2
+      }
+    ],
+    "word_count": 7
+  },
+  {
+    "id": "AA-48",
+    "title": "The Book",
+    "title_zh": "这本书",
+    "theme": "school",
+    "theme_zh": "学校",
+    "tag": "认识书本身",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "back cover",
+        "zh": "",
+        "tier": 1
+      },
+      {
+        "word": "front cover",
+        "zh": "",
+        "tier": 1
+      },
+      {
+        "word": "letters",
+        "zh": "字母",
+        "tier": 1
+      },
+      {
+        "word": "number",
+        "zh": "数字",
+        "tier": 2
+      },
+      {
+        "word": "pages",
+        "zh": "书页",
+        "tier": 2
+      },
+      {
+        "word": "title",
+        "zh": "书名",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-49",
+    "title": "Too Many Sweets",
+    "title_zh": "太多甜食",
+    "theme": "food",
+    "theme_zh": "食物",
+    "tag": "甜食数一数",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "belly",
+        "zh": "肚子",
+        "tier": 1
+      },
+      {
+        "word": "brownie",
+        "zh": "布朗尼",
+        "tier": 1
+      },
+      {
+        "word": "cookie",
+        "zh": "饼干",
+        "tier": 1
+      },
+      {
+        "word": "cupcake",
+        "zh": "纸杯蛋糕",
+        "tier": 2
+      },
+      {
+        "word": "ice cream",
+        "zh": "",
+        "tier": 2
+      },
+      {
+        "word": "pie",
+        "zh": "派",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-50",
+    "title": "My Gift for Mom",
+    "title_zh": "给妈妈的礼物",
+    "theme": "home",
+    "theme_zh": "家庭与日常",
+    "tag": "礼物惊喜",
+    "source_code": 0,
+    "source_label": "官方已核 · 2013 官方书目",
+    "pages": null,
+    "words": [
+      {
+        "word": "bow",
+        "zh": "蝴蝶结",
+        "tier": 1
+      },
+      {
+        "word": "bowl",
+        "zh": "碗",
+        "tier": 1
+      },
+      {
+        "word": "box",
+        "zh": "盒子",
+        "tier": 1
+      },
+      {
+        "word": "gift",
+        "zh": "礼物",
+        "tier": 2
+      },
+      {
+        "word": "hug",
+        "zh": "拥抱",
+        "tier": 2
+      },
+      {
+        "word": "paper",
+        "zh": "纸",
+        "tier": 2
+      },
+      {
+        "word": "smile",
+        "zh": "微笑",
+        "tier": 2
+      }
+    ],
+    "word_count": 7
+  },
+  {
+    "id": "AA-51",
+    "title": "My School Bus",
+    "title_zh": "我的校车",
+    "theme": "school",
+    "theme_zh": "学校",
+    "tag": "坐校车",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "bench",
+        "zh": "长椅",
+        "tier": 1
+      },
+      {
+        "word": "bus",
+        "zh": "公交车",
+        "tier": 1
+      },
+      {
+        "word": "door",
+        "zh": "门",
+        "tier": 1
+      },
+      {
+        "word": "seat",
+        "zh": "座位",
+        "tier": 2
+      },
+      {
+        "word": "steps",
+        "zh": "台阶",
+        "tier": 2
+      },
+      {
+        "word": "walk",
+        "zh": "走路",
+        "tier": 2
+      },
+      {
+        "word": "window",
+        "zh": "窗户",
+        "tier": 2
+      }
+    ],
+    "word_count": 7
+  },
+  {
+    "id": "AA-52",
+    "title": "Lunch at School",
+    "title_zh": "学校午餐",
+    "theme": "school",
+    "theme_zh": "学校",
+    "tag": "午餐盒指认",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "bag",
+        "zh": "包",
+        "tier": 1
+      },
+      {
+        "word": "carrots",
+        "zh": "胡萝卜",
+        "tier": 1
+      },
+      {
+        "word": "cookie",
+        "zh": "饼干",
+        "tier": 1
+      },
+      {
+        "word": "friends",
+        "zh": "朋友们",
+        "tier": 2
+      },
+      {
+        "word": "lunch",
+        "zh": "午餐",
+        "tier": 2
+      },
+      {
+        "word": "milk",
+        "zh": "牛奶",
+        "tier": 2
+      },
+      {
+        "word": "napkin",
+        "zh": "餐巾",
+        "tier": 2
+      },
+      {
+        "word": "noodles",
+        "zh": "面条",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-53",
+    "title": "The Fort",
+    "title_zh": "堡垒",
+    "theme": "home",
+    "theme_zh": "家庭与日常",
+    "tag": "毯子搭堡垒",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "blankets",
+        "zh": "毯子",
+        "tier": 1
+      },
+      {
+        "word": "chairs",
+        "zh": "椅子",
+        "tier": 1
+      },
+      {
+        "word": "food",
+        "zh": "食物",
+        "tier": 1
+      },
+      {
+        "word": "fort",
+        "zh": "堡垒",
+        "tier": 2
+      },
+      {
+        "word": "friends",
+        "zh": "朋友们",
+        "tier": 2
+      },
+      {
+        "word": "games",
+        "zh": "游戏",
+        "tier": 2
+      },
+      {
+        "word": "lights",
+        "zh": "灯",
+        "tier": 2
+      },
+      {
+        "word": "pillows",
+        "zh": "枕头",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-54",
+    "title": "Colorful Eggs",
+    "title_zh": "彩蛋",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "彩蛋找色",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "blue",
+        "zh": "蓝色",
+        "tier": 1
+      },
+      {
+        "word": "colorful",
+        "zh": "彩色的",
+        "tier": 1
+      },
+      {
+        "word": "egg",
+        "zh": "鸡蛋",
+        "tier": 1
+      },
+      {
+        "word": "green",
+        "zh": "绿色",
+        "tier": 2
+      },
+      {
+        "word": "orange",
+        "zh": "橙色",
+        "tier": 2
+      },
+      {
+        "word": "pink",
+        "zh": "粉色",
+        "tier": 2
+      },
+      {
+        "word": "purple",
+        "zh": "紫色",
+        "tier": 2
+      },
+      {
+        "word": "red",
+        "zh": "红色",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-55",
+    "title": "The Street",
+    "title_zh": "街道",
+    "theme": "place",
+    "theme_zh": "地点与出行",
+    "tag": "家门口街道",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "bike",
+        "zh": "自行车",
+        "tier": 1
+      },
+      {
+        "word": "fence",
+        "zh": "栅栏",
+        "tier": 1
+      },
+      {
+        "word": "flowers",
+        "zh": "花",
+        "tier": 1
+      },
+      {
+        "word": "friend",
+        "zh": "朋友",
+        "tier": 2
+      },
+      {
+        "word": "gate",
+        "zh": "大门",
+        "tier": 2
+      },
+      {
+        "word": "mailbox",
+        "zh": "邮箱",
+        "tier": 2
+      },
+      {
+        "word": "sidewalk",
+        "zh": "人行道",
+        "tier": 2
+      },
+      {
+        "word": "street",
+        "zh": "街道",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-56",
+    "title": "One",
+    "title_zh": "一",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "数到一",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "bed",
+        "zh": "床",
+        "tier": 1
+      },
+      {
+        "word": "blanket",
+        "zh": "毯子",
+        "tier": 1
+      },
+      {
+        "word": "book",
+        "zh": "书",
+        "tier": 1
+      },
+      {
+        "word": "desk",
+        "zh": "书桌",
+        "tier": 2
+      },
+      {
+        "word": "one",
+        "zh": "一",
+        "tier": 2
+      },
+      {
+        "word": "pillow",
+        "zh": "枕头",
+        "tier": 2
+      },
+      {
+        "word": "rug",
+        "zh": "地毯",
+        "tier": 2
+      },
+      {
+        "word": "toy",
+        "zh": "玩具",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-57",
+    "title": "Two",
+    "title_zh": "二",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "成对出现",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "birds",
+        "zh": "鸟",
+        "tier": 1
+      },
+      {
+        "word": "bugs",
+        "zh": "虫子",
+        "tier": 1
+      },
+      {
+        "word": "cats",
+        "zh": "猫",
+        "tier": 1
+      },
+      {
+        "word": "cows",
+        "zh": "牛",
+        "tier": 2
+      },
+      {
+        "word": "dogs",
+        "zh": "狗",
+        "tier": 2
+      },
+      {
+        "word": "fish",
+        "zh": "鱼",
+        "tier": 2
+      },
+      {
+        "word": "horses",
+        "zh": "马",
+        "tier": 2
+      },
+      {
+        "word": "two",
+        "zh": "二",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-58",
+    "title": "Three",
+    "title_zh": "三",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "三种动物数三",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "bears",
+        "zh": "熊",
+        "tier": 1
+      },
+      {
+        "word": "camels",
+        "zh": "骆驼",
+        "tier": 1
+      },
+      {
+        "word": "elephants",
+        "zh": "大象",
+        "tier": 1
+      },
+      {
+        "word": "frogs",
+        "zh": "青蛙",
+        "tier": 2
+      },
+      {
+        "word": "lions",
+        "zh": "狮子",
+        "tier": 2
+      },
+      {
+        "word": "monkeys",
+        "zh": "猴子",
+        "tier": 2
+      },
+      {
+        "word": "pandas",
+        "zh": "熊猫",
+        "tier": 2
+      },
+      {
+        "word": "three",
+        "zh": "三",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-59",
+    "title": "Four",
+    "title_zh": "四",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "车轮数四",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "airplanes",
+        "zh": "飞机",
+        "tier": 1
+      },
+      {
+        "word": "boats",
+        "zh": "船",
+        "tier": 1
+      },
+      {
+        "word": "buses",
+        "zh": "公交车",
+        "tier": 1
+      },
+      {
+        "word": "cars",
+        "zh": "汽车",
+        "tier": 2
+      },
+      {
+        "word": "carts",
+        "zh": "推车",
+        "tier": 2
+      },
+      {
+        "word": "four",
+        "zh": "四",
+        "tier": 2
+      },
+      {
+        "word": "trucks",
+        "zh": "卡车",
+        "tier": 2
+      },
+      {
+        "word": "vans",
+        "zh": "面包车",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-60",
+    "title": "Five",
+    "title_zh": "五",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "餐具数五",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "bowls",
+        "zh": "碗",
+        "tier": 1
+      },
+      {
+        "word": "chairs",
+        "zh": "椅子",
+        "tier": 1
+      },
+      {
+        "word": "cups",
+        "zh": "杯子",
+        "tier": 1
+      },
+      {
+        "word": "five",
+        "zh": "五",
+        "tier": 2
+      },
+      {
+        "word": "forks",
+        "zh": "叉子",
+        "tier": 2
+      },
+      {
+        "word": "lunches",
+        "zh": "午餐",
+        "tier": 2
+      },
+      {
+        "word": "pans",
+        "zh": "锅",
+        "tier": 2
+      },
+      {
+        "word": "plates",
+        "zh": "盘子",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-61",
+    "title": "Six",
+    "title_zh": "六",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "衣服数六",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "coat",
+        "zh": "外套",
+        "tier": 1
+      },
+      {
+        "word": "dresses",
+        "zh": "连衣裙",
+        "tier": 1
+      },
+      {
+        "word": "gloves",
+        "zh": "手套",
+        "tier": 1
+      },
+      {
+        "word": "hats",
+        "zh": "帽子",
+        "tier": 2
+      },
+      {
+        "word": "pants",
+        "zh": "裤子",
+        "tier": 2
+      },
+      {
+        "word": "shirts",
+        "zh": "衬衫",
+        "tier": 2
+      },
+      {
+        "word": "shorts",
+        "zh": "短裤",
+        "tier": 2
+      },
+      {
+        "word": "six",
+        "zh": "六",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-62",
+    "title": "Seven",
+    "title_zh": "七",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "小虫数七",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "bees",
+        "zh": "蜜蜂",
+        "tier": 1
+      },
+      {
+        "word": "frogs",
+        "zh": "青蛙",
+        "tier": 1
+      },
+      {
+        "word": "ladybugs",
+        "zh": "瓢虫",
+        "tier": 1
+      },
+      {
+        "word": "lizards",
+        "zh": "蜥蜴",
+        "tier": 2
+      },
+      {
+        "word": "seven",
+        "zh": "七",
+        "tier": 2
+      },
+      {
+        "word": "snakes",
+        "zh": "蛇",
+        "tier": 2
+      },
+      {
+        "word": "spiders",
+        "zh": "蜘蛛",
+        "tier": 2
+      },
+      {
+        "word": "turtles",
+        "zh": "乌龟",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-63",
+    "title": "Eight",
+    "title_zh": "八",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "雨天数八",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "backpacks",
+        "zh": "书包",
+        "tier": 1
+      },
+      {
+        "word": "bottles",
+        "zh": "瓶子",
+        "tier": 1
+      },
+      {
+        "word": "chairs",
+        "zh": "椅子",
+        "tier": 1
+      },
+      {
+        "word": "eight",
+        "zh": "八",
+        "tier": 2
+      },
+      {
+        "word": "friends",
+        "zh": "朋友们",
+        "tier": 2
+      },
+      {
+        "word": "hot dogs",
+        "zh": "",
+        "tier": 2
+      },
+      {
+        "word": "lights",
+        "zh": "灯",
+        "tier": 2
+      },
+      {
+        "word": "raincoats",
+        "zh": "雨衣",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-64",
+    "title": "Nine",
+    "title_zh": "九",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "农场数九",
+    "source_code": 5,
+    "source_label": "官方已核 · Reading A-Z 官方单册页",
+    "pages": null,
+    "words": [
+      {
+        "word": "bulls",
+        "zh": "公牛",
+        "tier": 1
+      },
+      {
+        "word": "chickens",
+        "zh": "鸡",
+        "tier": 1
+      },
+      {
+        "word": "cows",
+        "zh": "牛",
+        "tier": 1
+      },
+      {
+        "word": "geese",
+        "zh": "鹅",
+        "tier": 2
+      },
+      {
+        "word": "goats",
+        "zh": "山羊",
+        "tier": 2
+      },
+      {
+        "word": "horses",
+        "zh": "马",
+        "tier": 2
+      },
+      {
+        "word": "nine",
+        "zh": "九",
+        "tier": 2
+      },
+      {
+        "word": "pigs",
+        "zh": "猪",
+        "tier": 2
+      },
+      {
+        "word": "sheep",
+        "zh": "绵羊",
+        "tier": 2
+      }
+    ],
+    "word_count": 9
+  },
+  {
+    "id": "AA-65",
+    "title": "Ten",
+    "title_zh": "十",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "蔬果数十",
+    "source_code": 5,
+    "source_label": "官方已核 · Reading A-Z 官方单册页",
+    "pages": null,
+    "words": [
+      {
+        "word": "apples",
+        "zh": "苹果",
+        "tier": 1
+      },
+      {
+        "word": "beets",
+        "zh": "甜菜",
+        "tier": 1
+      },
+      {
+        "word": "carrots",
+        "zh": "胡萝卜",
+        "tier": 1
+      },
+      {
+        "word": "lemons",
+        "zh": "柠檬",
+        "tier": 2
+      },
+      {
+        "word": "pears",
+        "zh": "梨",
+        "tier": 2
+      },
+      {
+        "word": "potatoes",
+        "zh": "土豆",
+        "tier": 2
+      },
+      {
+        "word": "strawberries",
+        "zh": "草莓",
+        "tier": 2
+      },
+      {
+        "word": "tomatoes",
+        "zh": "番茄",
+        "tier": 2
+      },
+      {
+        "word": "ten",
+        "zh": "十",
+        "tier": 2
+      }
+    ],
+    "word_count": 9
+  },
+  {
+    "id": "AA-66",
+    "title": "Eleven",
+    "title_zh": "十一",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "派对数十一",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "balloons",
+        "zh": "气球",
+        "tier": 1
+      },
+      {
+        "word": "candy bars",
+        "zh": "",
+        "tier": 1
+      },
+      {
+        "word": "cards",
+        "zh": "卡片",
+        "tier": 1
+      },
+      {
+        "word": "cupcakes",
+        "zh": "纸杯蛋糕",
+        "tier": 2
+      },
+      {
+        "word": "eleven",
+        "zh": "十一",
+        "tier": 2
+      },
+      {
+        "word": "friends",
+        "zh": "朋友们",
+        "tier": 2
+      },
+      {
+        "word": "hats",
+        "zh": "帽子",
+        "tier": 2
+      },
+      {
+        "word": "pizzas",
+        "zh": "披萨",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-67",
+    "title": "Twelve",
+    "title_zh": "十二",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "厨房数十二",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "aprons",
+        "zh": "围裙",
+        "tier": 1
+      },
+      {
+        "word": "bowls",
+        "zh": "碗",
+        "tier": 1
+      },
+      {
+        "word": "cookies",
+        "zh": "饼干",
+        "tier": 1
+      },
+      {
+        "word": "cups",
+        "zh": "杯子",
+        "tier": 2
+      },
+      {
+        "word": "hats",
+        "zh": "帽子",
+        "tier": 2
+      },
+      {
+        "word": "pans",
+        "zh": "锅",
+        "tier": 2
+      },
+      {
+        "word": "plates",
+        "zh": "盘子",
+        "tier": 2
+      },
+      {
+        "word": "twelve",
+        "zh": "十二",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-68",
+    "title": "Green",
+    "title_zh": "绿色",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "绿色大自然",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "bird",
+        "zh": "鸟",
+        "tier": 1
+      },
+      {
+        "word": "forest",
+        "zh": "森林",
+        "tier": 1
+      },
+      {
+        "word": "frog",
+        "zh": "青蛙",
+        "tier": 1
+      },
+      {
+        "word": "grass",
+        "zh": "草地",
+        "tier": 2
+      },
+      {
+        "word": "insect",
+        "zh": "昆虫",
+        "tier": 2
+      },
+      {
+        "word": "leaf",
+        "zh": "叶子",
+        "tier": 2
+      },
+      {
+        "word": "lizard",
+        "zh": "蜥蜴",
+        "tier": 2
+      },
+      {
+        "word": "snake",
+        "zh": "蛇",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-69",
+    "title": "Orange",
+    "title_zh": "橙色",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "橙色秋天",
+    "source_code": 3,
+    "source_label": "官方已核 · Raz-Plus 对照表",
+    "pages": null,
+    "words": [
+      {
+        "word": "butterfly",
+        "zh": "蝴蝶",
+        "tier": 1
+      },
+      {
+        "word": "field",
+        "zh": "田野",
+        "tier": 1
+      },
+      {
+        "word": "flower",
+        "zh": "花",
+        "tier": 1
+      },
+      {
+        "word": "leaf",
+        "zh": "叶子",
+        "tier": 2
+      },
+      {
+        "word": "orange",
+        "zh": "橙色",
+        "tier": 2
+      },
+      {
+        "word": "pumpkin",
+        "zh": "南瓜",
+        "tier": 2
+      },
+      {
+        "word": "snake",
+        "zh": "蛇",
+        "tier": 2
+      },
+      {
+        "word": "sunset",
+        "zh": "日落",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-70",
+    "title": "Purple",
+    "title_zh": "紫色",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "紫色小物",
+    "source_code": 3,
+    "source_label": "官方已核 · Raz-Plus 对照表",
+    "pages": null,
+    "words": [
+      {
+        "word": "backpack",
+        "zh": "书包",
+        "tier": 1
+      },
+      {
+        "word": "ball",
+        "zh": "球",
+        "tier": 1
+      },
+      {
+        "word": "bucket",
+        "zh": "水桶",
+        "tier": 1
+      },
+      {
+        "word": "flip-flop",
+        "zh": "",
+        "tier": 2
+      },
+      {
+        "word": "hat",
+        "zh": "帽子",
+        "tier": 2
+      },
+      {
+        "word": "ice pop",
+        "zh": "",
+        "tier": 2
+      },
+      {
+        "word": "purple",
+        "zh": "紫色",
+        "tier": 2
+      },
+      {
+        "word": "shirt",
+        "zh": "衬衫",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-71",
+    "title": "Red",
+    "title_zh": "红色",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "红色食物",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "apple",
+        "zh": "苹果",
+        "tier": 1
+      },
+      {
+        "word": "beet",
+        "zh": "甜菜",
+        "tier": 1
+      },
+      {
+        "word": "cherry",
+        "zh": "樱桃",
+        "tier": 1
+      },
+      {
+        "word": "pepper",
+        "zh": "辣椒",
+        "tier": 2
+      },
+      {
+        "word": "potato",
+        "zh": "土豆",
+        "tier": 2
+      },
+      {
+        "word": "radish",
+        "zh": "小萝卜",
+        "tier": 2
+      },
+      {
+        "word": "red",
+        "zh": "红色",
+        "tier": 2
+      },
+      {
+        "word": "strawberry",
+        "zh": "草莓",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-72",
+    "title": "Yellow",
+    "title_zh": "黄色",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "黄色街景",
+    "source_code": 3,
+    "source_label": "官方已核 · Raz-Plus 对照表",
+    "pages": null,
+    "words": [
+      {
+        "word": "bus",
+        "zh": "公交车",
+        "tier": 1
+      },
+      {
+        "word": "cab",
+        "zh": "出租车",
+        "tier": 1
+      },
+      {
+        "word": "hat",
+        "zh": "帽子",
+        "tier": 1
+      },
+      {
+        "word": "light",
+        "zh": "光",
+        "tier": 2
+      },
+      {
+        "word": "lines",
+        "zh": "队伍",
+        "tier": 2
+      },
+      {
+        "word": "signs",
+        "zh": "标志",
+        "tier": 2
+      },
+      {
+        "word": "truck",
+        "zh": "卡车",
+        "tier": 2
+      },
+      {
+        "word": "yellow",
+        "zh": "黄色",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-73",
+    "title": "Black",
+    "title_zh": "黑色",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "黑色舞台",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "black",
+        "zh": "黑色",
+        "tier": 1
+      },
+      {
+        "word": "cape",
+        "zh": "披风",
+        "tier": 1
+      },
+      {
+        "word": "hat",
+        "zh": "帽子",
+        "tier": 1
+      },
+      {
+        "word": "rabbit",
+        "zh": "兔子",
+        "tier": 2
+      },
+      {
+        "word": "sheet",
+        "zh": "床单",
+        "tier": 2
+      },
+      {
+        "word": "stage",
+        "zh": "舞台",
+        "tier": 2
+      },
+      {
+        "word": "suit",
+        "zh": "西装",
+        "tier": 2
+      },
+      {
+        "word": "tie",
+        "zh": "领带",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-74",
+    "title": "White",
+    "title_zh": "白色",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "白色雪原",
+    "source_code": 3,
+    "source_label": "官方已核 · Raz-Plus 对照表",
+    "pages": null,
+    "words": [
+      {
+        "word": "eggs",
+        "zh": "鸡蛋",
+        "tier": 1
+      },
+      {
+        "word": "flowers",
+        "zh": "花",
+        "tier": 1
+      },
+      {
+        "word": "fox",
+        "zh": "狐狸",
+        "tier": 1
+      },
+      {
+        "word": "igloo",
+        "zh": "冰屋",
+        "tier": 2
+      },
+      {
+        "word": "owl",
+        "zh": "猫头鹰",
+        "tier": 2
+      },
+      {
+        "word": "seal",
+        "zh": "海豹",
+        "tier": 2
+      },
+      {
+        "word": "snow",
+        "zh": "雪",
+        "tier": 2
+      },
+      {
+        "word": "white",
+        "zh": "白色",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-75",
+    "title": "Blue",
+    "title_zh": "蓝色",
+    "theme": "color",
+    "theme_zh": "颜色与数字",
+    "tag": "蓝色游乐场",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "bench",
+        "zh": "长椅",
+        "tier": 1
+      },
+      {
+        "word": "bike",
+        "zh": "自行车",
+        "tier": 1
+      },
+      {
+        "word": "blue",
+        "zh": "蓝色",
+        "tier": 1
+      },
+      {
+        "word": "bottle",
+        "zh": "瓶子",
+        "tier": 2
+      },
+      {
+        "word": "helmet",
+        "zh": "头盔",
+        "tier": 2
+      },
+      {
+        "word": "playground",
+        "zh": "游乐场",
+        "tier": 2
+      },
+      {
+        "word": "sky",
+        "zh": "天空",
+        "tier": 2
+      },
+      {
+        "word": "slide",
+        "zh": "滑梯",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-76",
+    "title": "My Bath",
+    "title_zh": "洗澡",
+    "theme": "home",
+    "theme_zh": "家庭与日常",
+    "tag": "泡泡洗澡",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "bath",
+        "zh": "洗澡",
+        "tier": 1
+      },
+      {
+        "word": "bubbles",
+        "zh": "泡泡",
+        "tier": 1
+      },
+      {
+        "word": "shampoo",
+        "zh": "洗发水",
+        "tier": 1
+      },
+      {
+        "word": "soap",
+        "zh": "肥皂",
+        "tier": 2
+      },
+      {
+        "word": "towel",
+        "zh": "毛巾",
+        "tier": 2
+      },
+      {
+        "word": "tub",
+        "zh": "浴缸",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-77",
+    "title": "The Birthday Party",
+    "title_zh": "生日派对",
+    "theme": "home",
+    "theme_zh": "家庭与日常",
+    "tag": "生日许愿",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "balloons",
+        "zh": "气球",
+        "tier": 1
+      },
+      {
+        "word": "birthday",
+        "zh": "生日",
+        "tier": 1
+      },
+      {
+        "word": "candles",
+        "zh": "蜡烛",
+        "tier": 1
+      },
+      {
+        "word": "gifts",
+        "zh": "礼物",
+        "tier": 2
+      },
+      {
+        "word": "guests",
+        "zh": "客人",
+        "tier": 2
+      },
+      {
+        "word": "singing",
+        "zh": "唱歌",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-78",
+    "title": "Valentine's Day Gifts",
+    "title_zh": "情人节礼物",
+    "theme": "season",
+    "theme_zh": "季节与节日",
+    "tag": "送花送巧克力",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "balloons",
+        "zh": "气球",
+        "tier": 1
+      },
+      {
+        "word": "chocolates",
+        "zh": "巧克力",
+        "tier": 1
+      },
+      {
+        "word": "cookies",
+        "zh": "饼干",
+        "tier": 1
+      },
+      {
+        "word": "flowers",
+        "zh": "花",
+        "tier": 2
+      },
+      {
+        "word": "gifts",
+        "zh": "礼物",
+        "tier": 2
+      },
+      {
+        "word": "valentine",
+        "zh": "情人节",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-79",
+    "title": "The Baseball Game",
+    "title_zh": "棒球比赛",
+    "theme": "daily",
+    "theme_zh": "动作与运动",
+    "tag": "棒球场指认",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "base",
+        "zh": "垒",
+        "tier": 1
+      },
+      {
+        "word": "baseball",
+        "zh": "棒球",
+        "tier": 1
+      },
+      {
+        "word": "bat",
+        "zh": "蝙蝠",
+        "tier": 1
+      },
+      {
+        "word": "helmet",
+        "zh": "头盔",
+        "tier": 2
+      },
+      {
+        "word": "team",
+        "zh": "队伍",
+        "tier": 2
+      },
+      {
+        "word": "uniform",
+        "zh": "制服",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-80",
+    "title": "My Garden",
+    "title_zh": "我的花园",
+    "theme": "home",
+    "theme_zh": "家庭与日常",
+    "tag": "小园丁",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "garden",
+        "zh": "花园",
+        "tier": 1
+      },
+      {
+        "word": "hoe",
+        "zh": "锄头",
+        "tier": 1
+      },
+      {
+        "word": "hose",
+        "zh": "水管",
+        "tier": 1
+      },
+      {
+        "word": "plants",
+        "zh": "植物",
+        "tier": 2
+      },
+      {
+        "word": "seeds",
+        "zh": "种子",
+        "tier": 2
+      },
+      {
+        "word": "shovel",
+        "zh": "铲子",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-81",
+    "title": "We Go Camping",
+    "title_zh": "我们去露营",
+    "theme": "place",
+    "theme_zh": "地点与出行",
+    "tag": "搭帐篷露营",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "camp",
+        "zh": "营地",
+        "tier": 1
+      },
+      {
+        "word": "drive",
+        "zh": "开车",
+        "tier": 1
+      },
+      {
+        "word": "spot",
+        "zh": "地点",
+        "tier": 1
+      },
+      {
+        "word": "stories",
+        "zh": "故事",
+        "tier": 2
+      },
+      {
+        "word": "tent",
+        "zh": "帐篷",
+        "tier": 2
+      },
+      {
+        "word": "tools",
+        "zh": "工具",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-82",
+    "title": "Christmas Eve",
+    "title_zh": "平安夜",
+    "theme": "season",
+    "theme_zh": "季节与节日",
+    "tag": "圣诞袜礼物",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "cookies",
+        "zh": "饼干",
+        "tier": 1
+      },
+      {
+        "word": "eggnog",
+        "zh": "蛋奶酒",
+        "tier": 1
+      },
+      {
+        "word": "lights",
+        "zh": "灯",
+        "tier": 1
+      },
+      {
+        "word": "meal",
+        "zh": "一餐饭",
+        "tier": 2
+      },
+      {
+        "word": "presents",
+        "zh": "礼物",
+        "tier": 2
+      },
+      {
+        "word": "stockings",
+        "zh": "长袜",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-83",
+    "title": "This Kitchen",
+    "title_zh": "这个厨房",
+    "theme": "home",
+    "theme_zh": "家庭与日常",
+    "tag": "厨房寻宝",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "cookie jar",
+        "zh": "",
+        "tier": 1
+      },
+      {
+        "word": "counter",
+        "zh": "台面",
+        "tier": 1
+      },
+      {
+        "word": "cupboard",
+        "zh": "橱柜",
+        "tier": 1
+      },
+      {
+        "word": "fridge",
+        "zh": "冰箱",
+        "tier": 2
+      },
+      {
+        "word": "sink",
+        "zh": "水槽",
+        "tier": 2
+      },
+      {
+        "word": "stove",
+        "zh": "炉子",
+        "tier": 2
+      },
+      {
+        "word": "toaster",
+        "zh": "烤面包机",
+        "tier": 2
+      },
+      {
+        "word": "trash can",
+        "zh": "",
+        "tier": 2
+      }
+    ],
+    "word_count": 8
+  },
+  {
+    "id": "AA-84",
+    "title": "At the Lake",
+    "title_zh": "在湖边",
+    "theme": "place",
+    "theme_zh": "地点与出行",
+    "tag": "湖边玩水",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "boat",
+        "zh": "船",
+        "tier": 1
+      },
+      {
+        "word": "dock",
+        "zh": "码头",
+        "tier": 1
+      },
+      {
+        "word": "fish",
+        "zh": "鱼",
+        "tier": 1
+      },
+      {
+        "word": "lake",
+        "zh": "湖",
+        "tier": 2
+      },
+      {
+        "word": "rock",
+        "zh": "岩石",
+        "tier": 2
+      },
+      {
+        "word": "swimsuit",
+        "zh": "泳衣",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-85",
+    "title": "Good Night",
+    "title_zh": "晚安",
+    "theme": "home",
+    "theme_zh": "家庭与日常",
+    "tag": "睡前收尾",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "blanket",
+        "zh": "毯子",
+        "tier": 1
+      },
+      {
+        "word": "dream",
+        "zh": "梦",
+        "tier": 1
+      },
+      {
+        "word": "kiss",
+        "zh": "亲吻",
+        "tier": 1
+      },
+      {
+        "word": "moon",
+        "zh": "月亮",
+        "tier": 2
+      },
+      {
+        "word": "pillow",
+        "zh": "枕头",
+        "tier": 2
+      },
+      {
+        "word": "story",
+        "zh": "故事",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-86",
+    "title": "My Hanukkah",
+    "title_zh": "我的光明节",
+    "theme": "season",
+    "theme_zh": "季节与节日",
+    "tag": "点蜡烛过节",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "bread",
+        "zh": "面包",
+        "tier": 1
+      },
+      {
+        "word": "candle",
+        "zh": "蜡烛",
+        "tier": 1
+      },
+      {
+        "word": "family",
+        "zh": "家人",
+        "tier": 1
+      },
+      {
+        "word": "gift",
+        "zh": "礼物",
+        "tier": 2
+      },
+      {
+        "word": "hanukkah",
+        "zh": "光明节",
+        "tier": 2
+      },
+      {
+        "word": "toy",
+        "zh": "玩具",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-87",
+    "title": "My Closet",
+    "title_zh": "我的衣柜",
+    "theme": "home",
+    "theme_zh": "家庭与日常",
+    "tag": "衣柜穿搭",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "belts",
+        "zh": "腰带",
+        "tier": 1
+      },
+      {
+        "word": "blankets",
+        "zh": "毯子",
+        "tier": 1
+      },
+      {
+        "word": "closet",
+        "zh": "衣柜",
+        "tier": 1
+      },
+      {
+        "word": "hangers",
+        "zh": "衣架",
+        "tier": 2
+      },
+      {
+        "word": "pants",
+        "zh": "裤子",
+        "tier": 2
+      },
+      {
+        "word": "shoes",
+        "zh": "鞋",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-88",
+    "title": "My Easter",
+    "title_zh": "我的复活节",
+    "theme": "season",
+    "theme_zh": "季节与节日",
+    "tag": "找复活节蛋",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "basket",
+        "zh": "篮子",
+        "tier": 1
+      },
+      {
+        "word": "candy",
+        "zh": "糖果",
+        "tier": 1
+      },
+      {
+        "word": "dress",
+        "zh": "连衣裙",
+        "tier": 1
+      },
+      {
+        "word": "easter",
+        "zh": "复活节",
+        "tier": 2
+      },
+      {
+        "word": "eggs",
+        "zh": "鸡蛋",
+        "tier": 2
+      },
+      {
+        "word": "family",
+        "zh": "家人",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-89",
+    "title": "Summer Camp",
+    "title_zh": "夏令营",
+    "theme": "school",
+    "theme_zh": "学校",
+    "tag": "夏令营一天",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "art",
+        "zh": "美术",
+        "tier": 1
+      },
+      {
+        "word": "camp",
+        "zh": "营地",
+        "tier": 1
+      },
+      {
+        "word": "games",
+        "zh": "游戏",
+        "tier": 1
+      },
+      {
+        "word": "lake",
+        "zh": "湖",
+        "tier": 2
+      },
+      {
+        "word": "lunch",
+        "zh": "午餐",
+        "tier": 2
+      },
+      {
+        "word": "songs",
+        "zh": "歌",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-90",
+    "title": "The Subway",
+    "title_zh": "地铁",
+    "theme": "place",
+    "theme_zh": "地点与出行",
+    "tag": "坐地铁",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "doors",
+        "zh": "门",
+        "tier": 1
+      },
+      {
+        "word": "gate",
+        "zh": "大门",
+        "tier": 1
+      },
+      {
+        "word": "stairs",
+        "zh": "楼梯",
+        "tier": 1
+      },
+      {
+        "word": "subway",
+        "zh": "地铁",
+        "tier": 2
+      },
+      {
+        "word": "ticket",
+        "zh": "票",
+        "tier": 2
+      },
+      {
+        "word": "tunnel",
+        "zh": "隧道",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-91",
+    "title": "The Bookstore",
+    "title_zh": "书店",
+    "theme": "place",
+    "theme_zh": "地点与出行",
+    "tag": "书店选书",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "bookstore",
+        "zh": "书店",
+        "tier": 1
+      },
+      {
+        "word": "chair",
+        "zh": "椅子",
+        "tier": 1
+      },
+      {
+        "word": "helpers",
+        "zh": "帮手",
+        "tier": 1
+      },
+      {
+        "word": "room",
+        "zh": "房间",
+        "tier": 2
+      },
+      {
+        "word": "snacks",
+        "zh": "零食",
+        "tier": 2
+      },
+      {
+        "word": "story",
+        "zh": "故事",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-92",
+    "title": "Mom",
+    "title_zh": "妈妈",
+    "theme": "home",
+    "theme_zh": "家庭与日常",
+    "tag": "妈妈的爱",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "eyes",
+        "zh": "眼睛",
+        "tier": 1
+      },
+      {
+        "word": "help",
+        "zh": "帮助",
+        "tier": 1
+      },
+      {
+        "word": "love",
+        "zh": "爱",
+        "tier": 1
+      },
+      {
+        "word": "smile",
+        "zh": "微笑",
+        "tier": 2
+      },
+      {
+        "word": "tuck",
+        "zh": "掖被角",
+        "tier": 2
+      },
+      {
+        "word": "voice",
+        "zh": "声音",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-93",
+    "title": "Rain on Fairyland",
+    "title_zh": "仙境之雨",
+    "theme": "season",
+    "theme_zh": "季节与节日",
+    "tag": "童话雨",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "animals",
+        "zh": "动物",
+        "tier": 1
+      },
+      {
+        "word": "fairies",
+        "zh": "小仙子",
+        "tier": 1
+      },
+      {
+        "word": "flowers",
+        "zh": "花",
+        "tier": 1
+      },
+      {
+        "word": "leaves",
+        "zh": "叶子",
+        "tier": 2
+      },
+      {
+        "word": "rain",
+        "zh": "雨",
+        "tier": 2
+      },
+      {
+        "word": "roofs",
+        "zh": "屋顶",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-94",
+    "title": "On an Airplane",
+    "title_zh": "在飞机上",
+    "theme": "place",
+    "theme_zh": "地点与出行",
+    "tag": "坐飞机",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "airplane",
+        "zh": "飞机",
+        "tier": 1
+      },
+      {
+        "word": "pilot",
+        "zh": "飞行员",
+        "tier": 1
+      },
+      {
+        "word": "seat",
+        "zh": "座位",
+        "tier": 1
+      },
+      {
+        "word": "snack",
+        "zh": "小吃",
+        "tier": 2
+      },
+      {
+        "word": "ticket",
+        "zh": "票",
+        "tier": 2
+      },
+      {
+        "word": "window",
+        "zh": "窗户",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-95",
+    "title": "Animals Nap",
+    "title_zh": "动物午睡",
+    "theme": "animal",
+    "theme_zh": "动物与自然",
+    "tag": "动物睡午觉",
+    "source_code": 4,
+    "source_label": "官方已核 · 官方相关性表",
+    "pages": null,
+    "words": [
+      {
+        "word": "bat",
+        "zh": "蝙蝠",
+        "tier": 1
+      },
+      {
+        "word": "fish",
+        "zh": "鱼",
+        "tier": 1
+      },
+      {
+        "word": "giraffe",
+        "zh": "长颈鹿",
+        "tier": 1
+      },
+      {
+        "word": "horse",
+        "zh": "马",
+        "tier": 2
+      },
+      {
+        "word": "lizard",
+        "zh": "蜥蜴",
+        "tier": 2
+      },
+      {
+        "word": "naps",
+        "zh": "午睡",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-96",
+    "title": "Jungle Friends",
+    "title_zh": "丛林朋友",
+    "theme": "animal",
+    "theme_zh": "动物与自然",
+    "tag": "丛林朋友",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "friends",
+        "zh": "朋友们",
+        "tier": 1
+      },
+      {
+        "word": "frog",
+        "zh": "青蛙",
+        "tier": 1
+      },
+      {
+        "word": "jungle",
+        "zh": "丛林",
+        "tier": 1
+      },
+      {
+        "word": "monkey",
+        "zh": "猴子",
+        "tier": 2
+      },
+      {
+        "word": "snake",
+        "zh": "蛇",
+        "tier": 2
+      },
+      {
+        "word": "tiger",
+        "zh": "老虎",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-97",
+    "title": "The Movie",
+    "title_zh": "电影",
+    "theme": "place",
+    "theme_zh": "地点与出行",
+    "tag": "看电影",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "line",
+        "zh": "队伍",
+        "tier": 1
+      },
+      {
+        "word": "movie",
+        "zh": "电影",
+        "tier": 1
+      },
+      {
+        "word": "popcorn",
+        "zh": "爆米花",
+        "tier": 1
+      },
+      {
+        "word": "screen",
+        "zh": "屏幕",
+        "tier": 2
+      },
+      {
+        "word": "seats",
+        "zh": "座位",
+        "tier": 2
+      },
+      {
+        "word": "tickets",
+        "zh": "票",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  },
+  {
+    "id": "AA-98",
+    "title": "The Post Office",
+    "title_zh": "邮局",
+    "theme": "place",
+    "theme_zh": "地点与出行",
+    "tag": "寄一封信",
+    "source_code": 2,
+    "source_label": "官方已核 · Raz-Plus 技能表",
+    "pages": null,
+    "words": [
+      {
+        "word": "letter",
+        "zh": "字母",
+        "tier": 1
+      },
+      {
+        "word": "line",
+        "zh": "队伍",
+        "tier": 1
+      },
+      {
+        "word": "mailbox",
+        "zh": "邮箱",
+        "tier": 1
+      },
+      {
+        "word": "scale",
+        "zh": "秤",
+        "tier": 2
+      },
+      {
+        "word": "stamp",
+        "zh": "邮票",
+        "tier": 2
+      },
+      {
+        "word": "worker",
+        "zh": "工作人员",
+        "tier": 2
+      }
+    ],
+    "word_count": 6
+  }
+]
