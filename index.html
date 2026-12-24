@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
 <meta name="color-scheme" content="light dark"/>
 <link rel="icon" href="data:,"/>
-<title>RAZ 使用指南 — 陪孩子一起学 · AA 读法 · 学习策略 · 分级路线</title>
+<title>RAZ 使用指南 · 陪孩子一起学 · AA 读法 · 学习策略 · 分级路线</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -493,24 +493,27 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
    Each book = one clearly separated card: continuous number AA-01…,
    a category-coloured cover block with a big initial letter, the title
    as the main heading, tag + aux info secondary. */
-.aa-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:16px}
-.aa-card{display:flex;align-items:stretch;text-align:left;padding:0;overflow:hidden;border:2px solid var(--line);border-radius:18px;background:var(--surface);cursor:pointer;font-family:inherit;min-height:44px;box-shadow:0 3px 10px rgba(20,50,40,.09);color:var(--ink)}
+.aa-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:20px}
+.aa-card{display:flex;align-items:stretch;text-align:left;padding:0;overflow:hidden;border:1.5px solid var(--line);border-radius:20px;background:var(--surface);cursor:pointer;font-family:inherit;min-height:44px;box-shadow:0 2px 8px rgba(20,50,40,.06);color:var(--ink)}
 .aa-card:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 .aa-card:active{border-color:var(--teal)}
-.aa-card.sel{border-color:var(--teal)}
-.aa-cover{flex:0 0 92px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:12px 6px 10px;text-align:center}
+.aa-card.sel{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal)}
+.aa-cover{flex:0 0 88px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:16px 6px;text-align:center}
 .aa-num{font-family:"Nunito",sans-serif;font-weight:900;font-size:11.5px;letter-spacing:.04em;background:rgba(0,0,0,.55);color:#fff;padding:2px 8px;border-radius:999px}
-.aa-letter{font-family:"Nunito",sans-serif;font-weight:900;font-size:44px;line-height:1.05;margin-top:4px}
-.aa-cicon{font-size:19px;line-height:1.2}
-.aa-body{flex:1;min-width:0;padding:12px 14px 12px 12px;display:flex;flex-direction:column}
-.aa-title{font-family:"Nunito","Noto Sans SC",sans-serif;font-weight:900;font-size:18.5px;line-height:1.3}
+.aa-letter{font-family:"Nunito",sans-serif;font-weight:900;font-size:46px;line-height:1;margin-top:2px}
+.aa-cicon{font-size:20px;line-height:1.2}
+.aa-body{flex:1;min-width:0;padding:16px 16px 14px 14px;display:flex;flex-direction:column;gap:0}
+.aa-title{font-family:"Nunito","Noto Sans SC",sans-serif;font-weight:900;font-size:19px;line-height:1.25;letter-spacing:-.01em}
+.aa-title-zh{font-family:"Noto Sans SC",sans-serif;font-weight:700;font-size:13px;color:var(--muted);margin-left:6px;white-space:nowrap}
 .aa-sub{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:5px}
 .aa-zh{font-size:13px;font-weight:800;color:var(--muted)}
 .aa-badge{font-size:11px;font-weight:900;padding:2px 8px;border-radius:999px;white-space:nowrap}
 .aa-badge.ok{background:var(--teal);color:#fff}
 .aa-badge.wait{background:var(--amber-light);color:var(--amber);border:1px dashed var(--amber)}
-.aa-card .bk-tag{margin-top:8px;align-self:flex-start;background:var(--surface2);color:var(--ink);font-size:11.5px}
-.aa-card .bk-aux{margin-top:8px;padding-top:8px}
+.aa-card .bk-tag{margin-top:9px;align-self:flex-start;background:var(--ink);color:var(--bg);font-size:12px;padding:4px 10px}
+.aa-words{margin-top:10px;font-family:"Nunito","Noto Sans SC",sans-serif;font-weight:700;font-size:13.5px;line-height:1.55;color:var(--ink);word-break:break-word}
+.aa-words-label{font-family:"Noto Sans SC",sans-serif;font-size:11px;font-weight:900;letter-spacing:.04em;color:var(--muted);display:block;margin-bottom:1px}
+.aa-meta{margin-top:auto;padding-top:12px;font-size:12px;line-height:1.5;color:var(--muted);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .aa-src{margin-top:auto;padding-top:8px;font-size:11px;color:var(--muted);line-height:1.5}
 .aa-fdot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:1px}
 /* Detail cover band */
@@ -519,12 +522,24 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
 .aa-band-num{font-family:"Nunito",sans-serif;font-weight:900;font-size:12.5px;letter-spacing:.05em;background:rgba(0,0,0,.55);color:#fff;padding:3px 10px;border-radius:999px;display:inline-block}
 .aa-band h3{font-size:23px;font-weight:900;margin-top:6px;line-height:1.3}
 .aa-band .aa-band-sub{font-size:13.5px;font-weight:700;opacity:.85;margin-top:2px}
-@media (max-width:1100px){.aa-grid{grid-template-columns:1fr 1fr}}
+/* Bookshelf body text: short guide rows + collapsed source note */
+.shelf-guide{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sg-item{display:flex;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:13.5px;line-height:1.65;color:var(--muted)}
+.sg-item b{flex:0 0 auto;color:var(--teal-dark);font-weight:900;white-space:nowrap}
+.shelf-note{font-size:13px;color:var(--muted);margin-top:10px}
+.src-note{margin-bottom:14px}
+.src-note .faq-body p{margin:0 0 8px}
+.src-note .faq-body ul{margin:0 0 8px;padding-left:20px}
+.src-note .faq-body li{margin-bottom:4px}
+@media (max-width:860px){.shelf-guide{grid-template-columns:1fr}.sg-item{flex-direction:column;gap:2px}}
+@media (max-width:1100px){.aa-grid{grid-template-columns:1fr 1fr;gap:18px}}
 @media (max-width:860px){
-  .aa-grid{grid-template-columns:1fr;gap:12px}
-  .aa-cover{flex-basis:84px}
-  .aa-letter{font-size:40px}
-  .aa-title{font-size:18px}
+  .aa-grid{grid-template-columns:1fr;gap:14px}
+  .aa-cover{flex-basis:80px;padding:14px 4px}
+  .aa-letter{font-size:42px}
+  .aa-title{font-size:18.5px}
+  .aa-body{padding:14px 14px 12px 12px}
+  .aa-meta{white-space:normal}
 }
 
 </style>
@@ -549,9 +564,9 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
     <div class="hero-grid">
       <div>
         <div class="hero-eyebrow">给 2 岁+ 家庭的陪学指南 · 家长和孩子一起推 RAZ</div>
-        <h1>RAZ 不是刷完的，<br>是<em>陪读</em>出来的。<br><span class="coral">AA 一页一个词，</span><br>刚刚好。</h1>
-        <p class="hero-sub"><strong>帮家长和孩子一起把 RAZ 学进去，就是这份指南唯一的目标。</strong>方向定清楚，策略用对，素材备齐，每天几分钟也能高效吸收。很多家长翻开 AA 第一反应是太水了，一页一张图一个字，其实这正是它的设计，<strong>AA 是预阅读级，练的不是读句子，是图和词对上号。</strong></p>
-        <div class="hero-quote">先记住一句话，贯穿全篇：<b>AA 阶段，书是道具，家长才是领读的人。</b>孩子愿意指、愿意笑、愿意翻下一页，就是学到了。不要求跟读，不考试，不纠音。高效不靠买得多，靠陪得对、重复得巧、把词用回生活里。</div>
+        <h1>RAZ 是<em>陪读</em>出来的。<br><span class="coral">AA 一页一个词，</span><br>刚刚好。</h1>
+        <p class="hero-sub"><strong>这份指南只做一件事，帮家长和孩子一起把 RAZ 学进去。</strong>方向、策略、素材都在里面，每天几分钟就够。AA 一页一张图一个词，看着简单，其实是预阅读级该有的样子。<strong>这个阶段练的是图和词对上号，还没到读句子。</strong></p>
+        <div class="hero-quote">AA 阶段记住一句，<b>书是道具，家长才是领读的人。</b>孩子愿意指、愿意笑、愿意翻下一页，就是学到了。不要求跟读，不考试，不纠音。陪得对、重复得巧、把词用回生活里，比买得多管用。</div>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#books">先看 AA 全量书架 ↓</a>
           <a class="btn btn-ghost" href="#system">看体系总览</a>
@@ -574,7 +589,7 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
     <div class="sec-head">
       <span class="sec-tag tag-teal">体系总览 · 先看这张图</span>
       <h2>整个助手就五块，按顺序用</h2>
-      <p>以前内容是散着摆的，现在收成一个体系。核心是 AA 全量书架，98 本逐本上架，每本一个标签、一排辅助信息，扫一眼就知道今天读哪本、要不要拿道具、读完配什么。方法、策略、路线都围着书架转。</p>
+      <p>核心是 AA 全量书架。98 本逐本上架，每本一个标签加一排辅助信息，扫一眼就知道今天读哪本、要不要拿道具。方法、策略、路线都围着书架转。</p>
     </div>
     <div class="sys-map">
       <a class="sys-step" href="#books"><div class="no">01 · 核心</div><h3>AA 全量书架</h3><p>98 本逐本上架，每本一个标签 + 核心词、时长、道具、场景、难度，点开就是详细介绍和逐词领读要点。</p><div class="cnt">98 本全量 · 编号 AA-01 起</div></a>
@@ -594,7 +609,7 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
         <button type="button" class="tonight-pick" data-aa-pick="My Family"><span class="tp-ic">👨‍👩‍👦</span><span class="tp-t"><b>My Family · AA-05</b><small>#全家福认人 · 约 2 分钟 · 全家福照片</small></span><span class="tp-arrow">›</span></button>
         <button type="button" class="tonight-pick" data-aa-pick="Red"><span class="tp-ic">🔴</span><span class="tp-t"><b>Red</b><small>#红色食物 · 约 2 分钟 · 红色小物</small></span><span class="tp-arrow">›</span></button>
       </div>
-      <p class="tonight-note">读完只记三格：读了哪本、宝宝主动指了什么、明天还想不想读。兴趣一掉就停，停在还想读的时候。</p>
+      <p class="tonight-note">读完记三格就行。读了哪本、宝宝主动指了什么、明天还想不想读。兴趣一掉就停，停在还想读的时候。</p>
     </div>
 </div></div>
 <div class="screen" data-panel="books"><div class="screen-inner wrap">
@@ -603,11 +618,32 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
     <div class="sec-head">
       <span class="sec-tag tag-coral">核心 · AA 全量书架</span>
       <h2>AA 全量书架 · 98 本逐本上架</h2>
-      <p>书架只保留这一套全量书目，AA 的每一本都在这里，按下面四条线整理好，找书不用猜。第一，编号连续，AA-01 到 AA-98 一本一个号，报编号就能对上是哪本。第二，主题归类，98 本归到动物与自然、颜色与数字、方位与概念、学校、家庭与日常、地点与出行、季节与节日、食物、动作与运动九类，封面色块的颜色就是主题，绿色是动物、橙色是颜色数字，扫一眼颜色就知道这本讲哪一类。第三，核对状态逐本标明，98 本已全部在官方源里逐本核到，每本挂绿色实心徽章，出处逐本写在卡片底部，最后两本 Nine、Ten 是在 Reading A-Z 官方单册页上补核到的。第四，每本不点开就能选册，书名下面带专属标签、核心词、时长页数、道具、场景、难度；点开任意一本，里面是同结构的详细介绍，本册讲什么、每个核心词配中文意思、专属话术和动作逐个领读、读前准备、读后游戏、生活复现点、配歌和过关信号，全都写齐。不同版本书名和词序略有差异，按编号、标签和核心词对号入座就行。</p>
+      <p>AA 的每一本都在这里。先看编号和封面颜色定位，再看书名下面的标签和辅助信息选册，点开任意一本，就是详细介绍和逐词领读。</p>
     </div>
+    <div class="shelf-guide">
+      <div class="sg-item"><b>编号定位</b><span>AA-01 到 AA-98 一本一个号，报编号就能对上是哪本。</span></div>
+      <div class="sg-item"><b>主题分色</b><span>九个主题各一种封面色，绿色是动物与自然、橙色是颜色与数字，扫一眼颜色就知道这本讲哪一类。</span></div>
+      <div class="sg-item"><b>核对状态</b><span>98 本已全部在官方源里逐本核到，每本挂绿色「官方已核」徽章，出处在卡片底部。Nine、Ten 最后在官方单册页上补核到。</span></div>
+      <div class="sg-item"><b>不点开能选册</b><span>每本带专属标签、核心词、时长页数、道具、场景、难度。点开是本册介绍、逐词领读、读后游戏和过关信号。</span></div>
+    </div>
+    <p class="shelf-note">不同版本书名和词序略有差异，按编号、标签和核心词对号入座就行。</p>
 
-    <div id="aaShelf" style="margin-top:26px">
-      <p style="font-size:13.5px;color:var(--muted);line-height:1.7">书名核对口径（2026-12-24 二次复核）：「官方已核」只认 Learning A-Z 官方源逐本核到，98 本已全部核完，出处分五种，逐本标在每张卡上。① Reading A-Z 官方分级书目 PDF（2013-06-03，含 2 本 Benchmark）42 本；② Raz-Plus 官方 Books by Skills 技能表，LAZ Level 一栏标 aa，49 本；③ Raz-Plus 官方 Florida 内容对照表标 Level aa，4 本（Orange、Purple、Yellow、White）；④ Learning A-Z 官方 Level AA 相关性表（2019），1 本（Animals Nap，现行 Raz-Plus 目录改题 Nap Time）；⑤ Reading A-Z 官方单册页 2 本（Nine、Ten，上轮技能表触发限流没核完，本轮改走官方单册页逐本核到：Nine 官方页标 Level aa、16 词，词表 bulls、chickens、cows、geese、goats、horses、nine、pigs、sheep；Ten 官方页标 Level aa、Lexile BR50L、16 词，词表 apples、beets、carrots、lemons、pears、potatoes、strawberries、tomatoes，两本词表已按官方页补齐，原先各漏收的 sheep 和 tomatoes 这次补上了）。官方源：<a href="https://www.readinga-z.com/updates/raz_leveled_list.pdf" target="_blank" rel="noopener">2013 官方分级书目 PDF</a> · <a href="https://www.raz-plus.com/helpful-tools/books-by-skills-chart/" target="_blank" rel="noopener">Raz-Plus 官方技能表</a> · <a href="https://www.readinga-z.com/book.php?id=2195" target="_blank" rel="noopener">Nine 官方单册页</a> · <a href="https://www.readinga-z.com/book/book-detail-redesign.php?id=2203" target="_blank" rel="noopener">Ten 官方单册页</a>。页数按 AA 纸书通行版式约 10 页估，实际以手边版本为准。每张卡按 AA-01 到 AA-98 编号，封面色块按主题分色，绿色是动物、橙色是颜色数字，找书先看编号和颜色，再看书名。</p>
+    <div id="aaShelf" style="margin-top:18px">
+      <details class="src-note">
+        <summary>书目核对口径与官方出处（2026-12-24 二次复核）</summary>
+        <div class="faq-body">
+          <p>「官方已核」只认 Learning A-Z 官方源逐本核到。98 本已全部核完，出处分五种，逐本标在每张卡上：</p>
+          <ul>
+            <li>① Reading A-Z 官方分级书目 PDF（2013-06-03，含 2 本 Benchmark）：42 本</li>
+            <li>② Raz-Plus 官方 Books by Skills 技能表，LAZ Level 一栏标 aa：49 本</li>
+            <li>③ Raz-Plus 官方 Florida 内容对照表标 Level aa：4 本（Orange、Purple、Yellow、White）</li>
+            <li>④ Learning A-Z 官方 Level AA 相关性表（2019）：1 本（Animals Nap，现行 Raz-Plus 目录改题 Nap Time）</li>
+            <li>⑤ Reading A-Z 官方单册页：2 本（Nine、Ten）。Nine 官方页标 Level aa、16 词，词表 bulls、chickens、cows、geese、goats、horses、nine、pigs、sheep。Ten 官方页标 Level aa、Lexile BR50L、16 词，词表 apples、beets、carrots、lemons、pears、potatoes、strawberries、tomatoes。两本词表按官方页补齐，含原先漏收的 sheep 和 tomatoes</li>
+          </ul>
+          <p>官方源：<a href="https://www.readinga-z.com/updates/raz_leveled_list.pdf" target="_blank" rel="noopener">2013 官方分级书目 PDF</a> · <a href="https://www.raz-plus.com/helpful-tools/books-by-skills-chart/" target="_blank" rel="noopener">Raz-Plus 官方技能表</a> · <a href="https://www.readinga-z.com/book.php?id=2195" target="_blank" rel="noopener">Nine 官方单册页</a> · <a href="https://www.readinga-z.com/book/book-detail-redesign.php?id=2203" target="_blank" rel="noopener">Ten 官方单册页</a></p>
+          <p>页数按 AA 纸书通行版式约 10 页估，实际以手边版本为准。找书先看编号和颜色，再看书名。</p>
+        </div>
+      </details>
       <div id="aaListView">
         <div class="bk-toolbar">
           <input class="bk-search" id="aaSearch" type="search" placeholder="搜全量书架：输入 zoo、红色、校车、露营、厨房…" aria-label="搜索 AA 全量书架">
@@ -622,7 +658,7 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
       </div>
     </div>
 
-    <div class="callout callout-teal books-order-note" style="margin-top:16px"><b>98 本怎么挑着读</b>不用按编号从头刷到尾，按孩子的生活半径挑就行。先挑动物、食物、家庭这几类天天见、能拿实物对照的，再挑颜色数字和学校类能在屋里玩的，最后挑地点出行和动作类要出门或站起来玩的。一批读 3 到 4 本，同主题连着读一周，读到能听词指对图再换下一批。98 本全读完不是目标，读熟二三十本喜欢的，词能用回生活里，比赶进度翻完全量有用得多。用上面的主题筛选先圈出一类，再用搜索找具体的词或场景，是最快的选册方式。</div>
+    <div class="callout callout-teal books-order-note" style="margin-top:16px"><b>98 本怎么挑着读</b>不用按编号从头刷到尾，按孩子的生活半径挑。动物、食物、家庭天天见、能拿实物对照，先读这几类。颜色数字和学校类能在屋里玩，放第二批。地点出行和动作类要出门或站起来玩，放后面。一批 3 到 4 本，同主题连着读一周，能听词指对图再换下一批。读熟二三十本喜欢的，词能用回生活里，就够了。选册先用主题筛选圈出一类，再用搜索找具体的词或场景，最快。</div>
   </section>
 
 </div></div>
@@ -630,25 +666,25 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
   <!-- WHY AA -->
   <section id="aa">
     <div class="sec-head">
-      <span class="sec-tag tag-teal">02 · 领读方法 — 先懂 AA</span>
+      <span class="sec-tag tag-teal">02 · 领读方法 · 先懂 AA</span>
       <h2>为什么 AA 一页只有一个词</h2>
-      <p>不是偷工减料，是把信息量压到最低，让两岁多的孩子一次只完成一个动作，看图，听词。它在铺四件小事，每一件都是以后认字读书的地基。</p>
+      <p>一页一个词，是故意把信息量压到最低。两岁多的孩子一次只做一个动作，看图，听词。下面四件小事，都是以后认字读书的地基。</p>
     </div>
     <div class="why-list">
       <div class="why-item"><div class="why-num">1</div><div><h3>图和词对上号</h3><p>看到苹果的图，听到 <span class="en">apple</span>，知道这两个是一回事。这是单词最初的学法，不靠中文翻译，靠实物和画面直接连。</p></div></div>
       <div class="why-item"><div class="why-num">2</div><div><h3>知道字是一块一块的</h3><p>一页一个词，孩子慢慢会发现，书上的字是一个个独立的小块，一个词占一个位置。这个意识叫 print awareness，是认字之前的第一步。</p></div></div>
-      <div class="why-item"><div class="why-num">3</div><div><h3>按主题成串攒词</h3><p>一本讲动物，一本讲食物，一本讲颜色和数字。词不是散着记的，是按生活场景成串进脑子的，提取的时候也成串出来。</p></div></div>
+      <div class="why-item"><div class="why-num">3</div><div><h3>按主题成串攒词</h3><p>一本讲动物，一本讲食物，一本讲颜色和数字。词按生活场景成串进脑子，提取的时候也成串出来。</p></div></div>
       <div class="why-item"><div class="why-num">4</div><div><h3>学会书是怎么读的</h3><p>从左往右看，一页页往后翻，封面是开始，翻完是结束。这些大人觉得理所当然的事，两岁孩子都是在 AA 这种最简单的书里练熟的。</p></div></div>
     </div>
-    <div class="callout callout-coral"><b>定位先摆正：</b>这个年龄，英语启蒙的主力其实是儿歌和生活绘本，互动性比 RAZ 强。RAZ AA 放在睡前或零碎时间当补充，当看图说话的单词卡书用。等三岁多坐得住、对句子有反应了，再切到 A 级正式刷分级，那时候就顺了。</div>
+    <div class="callout callout-coral"><b>先说定位。</b>这个年龄，英语启蒙的主力是儿歌和生活绘本，互动性比 RAZ 强。RAZ AA 放在睡前或零碎时间当补充，当看图说话的单词卡书用。三岁多坐得住、对句子有反应了，再切到 A 级，那时候就顺了。</div>
   </section>
 
   <!-- DEMO -->
   <section id="demo">
     <div class="sec-head">
-      <span class="sec-tag tag-coral">02 · 领读方法 — 动手演示</span>
+      <span class="sec-tag tag-coral">02 · 领读方法 · 动手演示</span>
       <h2>一页书的四步读法，点一点试试</h2>
-      <p>左边是一本模拟的 AA 小书，主题是食物和动物。翻页看看每一页长什么样，右边是这一页对应的家长话术，照着念就行，中英夹着说完全没问题。</p>
+      <p>左边是一本模拟 AA 小书。翻页看每页长什么样，右边是对应的家长话术，照着念就行，中英夹着说没问题。</p>
     </div>
     <div class="demo-wrap">
       <div class="book">
@@ -673,24 +709,24 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
     </div>
 
     <div class="card" style="margin-top:18px">
-      <h3 style="font-size:18px;font-weight:900;margin-bottom:6px">整本书的读法：三遍循环，不赶进度</h3>
+      <h3 style="font-size:18px;font-weight:900;margin-bottom:6px">整本书的读法，三遍循环，不赶进度</h3>
       <div class="pass">
         <div class="pass-badge"><div class="big">1st</div><div class="small">第一遍</div></div>
-        <div><h3>顺着翻完，纯听</h3><p>你读词就行，语速放慢，关键词稍微拖长。一本 AA 也就一两分钟，先让孩子对这本书的声音和节奏有个整体印象。</p><div class="do">做法：一页一个词，指着图读，不停下来提问，不要求回应。</div></div>
+        <div><h3>顺着翻完，纯听</h3><p>你读词就行，语速放慢，关键词稍微拖长。一本 AA 也就一两分钟，先让孩子对这本书的声音和节奏有个整体印象。</p><div class="do">一页一个词，指着图读，不停下来提问，不要求回应。</div></div>
       </div>
       <div class="pass">
         <div class="pass-badge"><div class="big">2nd</div><div class="small">第二遍</div></div>
-        <div><h3>互动着读，多指、多做动作</h3><p>这一遍把速度放下来。问 Where is the dog? 让他指，做动作，学叫声。他指对了就夸，具体夸，你找到了，好厉害。</p><div class="do">做法：多问“在哪里”让他指，少问“这是什么”让他说。指认比说出容易得多，成功率高，孩子才愿意继续。</div></div>
+        <div><h3>互动着读，多指、多做动作</h3><p>这一遍把速度放下来。问 Where is the dog? 让他指，做动作，学叫声。他指对了就夸，具体夸，你找到了，好厉害。</p><div class="do">多问“在哪里”让他指，少问“这是什么”让他说。指认比说出容易，成功率高，孩子才愿意继续。</div></div>
       </div>
       <div class="pass">
         <div class="pass-badge"><div class="big">3rd+</div><div class="small">后面几天</div></div>
-        <div><h3>重复同一批书，别急着换新的</h3><p>两岁孩子靠重复记词。同一批 5 到 8 本反复读一周，比每天换新书有用得多。读到他能抢着翻页、能提前指对图，就是词在往里进了。</p><div class="do">做法：一批书读 5 到 7 天再换下一批。换得太勤，每本都是第一遍，等于没读。</div></div>
+        <div><h3>重复同一批书，别急着换新的</h3><p>两岁孩子靠重复记词。同一批 5 到 8 本反复读一周，比每天换新书有用得多。读到他能抢着翻页、能提前指对图，就是词在往里进了。</p><div class="do">一批书读 5 到 7 天再换下一批。换得太勤，每本都是第一遍，等于没读。</div></div>
       </div>
       <div class="dodont">
         <div class="do-box good"><h3>这样做，对</h3><ul><li>有实物就拿实物，指图的同时摸一摸、咬一口（食物类）</li><li>他不跟读就直接翻页，不停留</li><li>挑他喜欢的主题先读，动物、车、食物、身体</li><li>读到他走开就收，不追着读完</li></ul></div>
         <div class="do-box bad"><h3>这样做，先别</h3><ul><li>不说“跟妈妈/爸爸读一遍”，不逐词纠发音</li><li>不指着字教认字母拼读，AA 阶段还不到时候</li><li>不拿“今天学了几个词”当验收标准</li><li>不为了打卡硬刷完一级近百本</li></ul></div>
       </div>
-      <div class="callout callout-teal" style="margin-top:16px"><b>选书原则：</b>AA 近百本，跳过去大半没有任何损失。读熟十几二十本喜欢的，远胜赶进度翻完一百本。孩子反复要读同一本，是好事，顺着他。</div>
+      <div class="callout callout-teal" style="margin-top:16px"><b>选书原则。</b>AA 近百本，跳过一半没损失。读熟十几二十本喜欢的，比赶进度翻完一百本强。孩子反复要读同一本，顺着他。</div>
     </div>
   </section>
 
@@ -705,7 +741,7 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
     </div>
 
     <div class="grid3">
-      <div class="card"><h3 style="font-size:16.5px;font-weight:900;color:var(--teal)">方向一 · 先输入，后输出</h3><p style="font-size:14.5px;color:var(--muted);margin-top:8px;line-height:1.7">顺序不能反。先大量听、看图指认，听懂了自然会说。AA 到 A 只考核一件事，能不能听词指对图。开口是结果，不是每天要逼出来的任务。</p></div>
+      <div class="card"><h3 style="font-size:16.5px;font-weight:900;color:var(--teal)">方向一 · 先输入，后输出</h3><p style="font-size:14.5px;color:var(--muted);margin-top:8px;line-height:1.7">顺序不能反。先大量听、看图指认，听懂了自然会说。AA 到 A 只考核一件事，能不能听词指对图。开口是结果，不用每天逼。</p></div>
       <div class="card"><h3 style="font-size:16.5px;font-weight:900;color:var(--coral)">方向二 · 先生活，后书本</h3><p style="font-size:14.5px;color:var(--muted);margin-top:8px;line-height:1.7">书里读到的词，当天在生活里再出现一次才算学完。读完 dog，出门见狗补一句；读完 apple，吃苹果时再说一次。脱离场景的词，背得快忘得也快。</p></div>
       <div class="card"><h3 style="font-size:16.5px;font-weight:900;color:var(--amber)">方向三 · 先兴趣，后进度</h3><p style="font-size:14.5px;color:var(--muted);margin-top:8px;line-height:1.7">按孩子喜欢的主题排顺序，不按书号排。喜欢车就先读车，喜欢动物就先读动物。愿意翻页的十分钟，顶得上被按着读的半小时。</p></div>
     </div>
@@ -715,9 +751,9 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
       <p style="font-size:14.5px;color:var(--muted);margin-bottom:8px">都不用额外花钱，改的是陪读的方法。</p>
       <div class="pass"><div class="pass-badge"><div class="big">01</div><div class="small">少量高频</div></div><div><h3>一批 5–8 本，连读一周</h3><p>新书天天换，等于天天都是第一遍。一批书反复读，词在不同页、不同天里反复出现，孩子不用背就记住了。读到他能抢着指、抢着接词，再换下一批。</p></div></div>
       <div class="pass"><div class="pass-badge"><div class="big">02</div><div class="small">指认优先</div></div><div><h3>多问在哪里，少问这是什么</h3><p>指认比说出容易，成功率高，孩子才愿意玩下去。Where is the cat? 让他指。等指认又快又准，开口往往自己就来了，不用催。</p></div></div>
-      <div class="pass"><div class="pass-badge"><div class="big">03</div><div class="small">动作翻译</div></div><div><h3>动词和叫声，演出来不解释</h3><p>run 就跑两步，peel 就做剥皮动作，dog 就学一声叫。身体动过的词记得最牢，这也是低幼阶段家长领读比任何音频都强的地方，音频给不了动作和眼神。</p></div></div>
+      <div class="pass"><div class="pass-badge"><div class="big">03</div><div class="small">动作翻译</div></div><div><h3>动词和叫声，演出来不解释</h3><p>run 就跑两步，peel 就做剥皮动作，dog 就学一声叫。身体动过的词记得最牢。音频给不了动作和眼神，这块家长领读替不了。</p></div></div>
       <div class="pass"><div class="pass-badge"><div class="big">04</div><div class="small">旧词复现</div></div><div><h3>新页里主动串旧词</h3><p>读到 red，顺口说一句 red apple，把上周的词带回来。RAZ 本身就是这么设计的，家长再有意识地串一串，复习就藏在新内容里，不用单独安排复习课。</p></div></div>
-      <div class="pass"><div class="pass-badge"><div class="big">05</div><div class="small">见好就收</div></div><div><h3>他走开就停，不追着读完</h3><p>注意力到头时硬读，孩子记住的是烦，不是词。宁可每天愉快地读 5 分钟连读一个月，也不要一次读到哭、之后见书就躲。节奏感比单次时长重要得多。</p></div></div>
+      <div class="pass"><div class="pass-badge"><div class="big">05</div><div class="small">见好就收</div></div><div><h3>他走开就停，不追着读完</h3><p>注意力到头时硬读，孩子记住的是烦，词没进去。每天愉快地读 5 分钟连读一个月，比一次读到哭强得多。节奏感比单次时长重要。</p></div></div>
     </div>
 
     <div class="grid2" style="margin-top:16px">
@@ -740,7 +776,7 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
           <li><span class="ck">翻</span><span>自己翻页、自己选今天读哪本，选择权给他，兴趣才留得住</span></li>
           <li><span class="ck">说</span><span>想说才说，蹦单词、接下半句都算，不设每日指标</span></li>
         </ul>
-        <p style="font-size:13.5px;color:var(--muted);margin-top:10px;line-height:1.65">音频和官方 App 可以帮忙解决发音，家长拿不准的词先听一遍再读给孩子听就行。工具只补发音这一块，领读、互动和生活连接，始终是家长在场才有的。</p>
+        <p style="font-size:13.5px;color:var(--muted);margin-top:10px;line-height:1.65">发音拿不准，先用官方音频听一遍再读给孩子听。领读、互动和生活连接，音频替不了。</p>
       </div>
     </div>
   </section>
@@ -750,7 +786,7 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
     <div class="sec-head">
       <span class="sec-tag tag-purple">04 · 素材包</span>
       <h2>不用买什么，现成的素材这样备</h2>
-      <p>陪学需要的素材不多，贵在顺手。下面四组直接照着用，打印也好，手机里存着看也好，都是为了让你每天拿起书就知道怎么开始。</p>
+      <p>陪学素材不用多，顺手就行。下面四组照着用，打印或存手机都可以，拿起书就知道怎么开始。</p>
     </div>
 
     <div class="grid2">
@@ -795,10 +831,10 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
           <li><span class="ck">2</span><span><b>哪些词能指对了</b>，随手记下，这是判断要不要换批的唯一依据</span></li>
           <li><span class="ck">3</span><span><b>哪本他主动要读</b>，下周把这本留下，新批里继续混着读</span></li>
         </ul>
-        <p style="font-size:13.5px;color:var(--muted);margin-top:10px">记录是为了帮你判断节奏，不是为了交作业。一周回头看一眼，两分钟就够。</p>
+        <p style="font-size:13.5px;color:var(--muted);margin-top:10px">记录只为帮你判断节奏。一周回头看一眼，两分钟就够。</p>
       </div>
     </div>
-    <div class="callout callout-teal" style="margin-top:16px"><b>素材的原则就一条，少而顺手。</b>话术卡存手机、主题清单贴书架旁、一批书单独放一个小篮子。拿起来就能读，准备成本越低，每天那 5 到 10 分钟越容易真的发生。</div>
+    <div class="callout callout-teal" style="margin-top:16px"><b>素材的原则就一条，少而顺手。</b>话术卡存手机，主题清单贴书架旁，一批书单独放一个小篮子。拿起来就能读，那 5 到 10 分钟才容易真的发生。</div>
   </section>
 
   <!-- MEDIA -->
@@ -806,33 +842,33 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
     <div class="sec-head">
       <span class="sec-tag tag-sky">04 · 音频与视频入口</span>
       <h2>听的和看的，只从官方入口进</h2>
-      <p>家长领读解决互动，音频解决发音，儿歌解决动作和节奏，这三样凑齐，AA 的输入就完整了。下面只放官方和公开合法的入口，RAZ 的原版音频只走 Raz-Kids 官方渠道，网盘里流传的音频包版本对不上、音质没保证，也涉及版权，不要用。每本领读卡尾巴上标的那首配套儿歌，在这一部分都能找到出处。</p>
+      <p>家长领读管互动，音频管发音，儿歌管动作和节奏，三样凑齐，AA 的输入就完整了。下面只放官方和公开合法的入口。RAZ 原版音频只走 Raz-Kids，网盘流传的音频包版本对不上，也涉及版权，不要用。每本书详情里标的配套儿歌，在这一部分都能找到出处。</p>
     </div>
 
     <div class="grid3">
       <div class="card res-card">
         <div class="from" style="color:var(--teal)">官方音频 · RAZ 本尊</div>
         <h3>Raz-Kids 官网</h3>
-        <p>RAZ 官方平台，每本书都有原版音频，点耳机图标是 Listen 模式，孩子听音频、你拿着纸书跟着翻页，是最省力的领读搭档。发音拿不准的词，读之前先在这里听一遍。平台是订阅制，需要官方账号登录，手机端在应用商店搜 Kids A-Z 下载官方 App。</p>
+        <p>RAZ 官方平台，每本书都有原版音频。点耳机图标是 Listen 模式，孩子听音频，你拿纸书跟着翻页。发音拿不准的词，读之前先在这里听一遍。订阅制，要官方账号登录。手机端在应用商店搜 Kids A-Z。</p>
         <a class="btn btn-primary" href="https://www.raz-kids.com/" target="_blank" rel="noopener">打开 Raz-Kids 官网 ↗</a>
       </div>
       <div class="card res-card">
         <div class="from" style="color:var(--coral)">儿歌视频 · 免费</div>
         <h3>Super Simple 官网</h3>
-        <p>Super Simple Songs 的官方站点，儿歌视频、免费闪卡和手工素材都在里面，语速慢、动作多，天生就是给低幼磨耳朵设计的。视频端也可以在 YouTube 搜官方频道 Super Simple Songs - Kids Songs（@SuperSimpleSongs），认准官方频道再放给孩子看。</p>
+        <p>Super Simple Songs 官方站点。儿歌视频、免费闪卡和手工素材都在里面，语速慢、动作多，适合低幼磨耳朵。YouTube 上搜官方频道 Super Simple Songs - Kids Songs（@SuperSimpleSongs），认准官方频道再放。</p>
         <a class="btn btn-primary" href="https://supersimple.com" target="_blank" rel="noopener">打开 Super Simple 官网 ↗</a>
       </div>
       <div class="card res-card">
         <div class="from" style="color:var(--sky)">儿歌与故事 · 免费</div>
         <h3>British Council 儿童英语</h3>
-        <p>英国文化教育协会的 LearnEnglish Kids，免费，国内网络可以直接打开。进去选 Listen and watch 里的 Songs，Old MacDonald、The Wheels on the Bus、I Can Sing a Rainbow 这些领读卡里配的歌大半在里面，还有短故事视频可以当睡前听力。</p>
+        <p>英国文化教育协会的 LearnEnglish Kids，免费，国内能直接打开。选 Listen and watch 里的 Songs，领读卡里配的歌大半在里面。还有短故事视频，可以当睡前听力。</p>
         <a class="btn btn-primary" href="https://learnenglishkids.britishcouncil.org/" target="_blank" rel="noopener">打开 LearnEnglish Kids ↗</a>
       </div>
     </div>
 
     <div class="card" style="margin-top:16px">
       <h3 style="font-size:18px;font-weight:900;margin-bottom:6px">读哪本，配哪首歌</h3>
-      <p style="font-size:14.5px;color:var(--muted);margin-bottom:10px">歌不是读完书的奖励，是同一批词换个形式再出现一遍。读完书当天或者第二天放对应的歌，孩子会在歌里认出刚学过的词，那个瞬间就是吸收发生的证据。</p>
+      <p style="font-size:14.5px;color:var(--muted);margin-bottom:10px">配歌也是复习，同一批词换个形式再出现一遍。读完书当天或第二天放对应的歌，孩子在歌里认出刚学过的词，复习就完成了。</p>
       <div class="table-scroll">
       <table class="song-table" aria-label="按主题配儿歌">
         <thead><tr><th>在读的书</th><th>配这首歌</th><th>去哪听</th><th>怎么用</th></tr></thead>
@@ -858,17 +894,17 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
       <div class="card">
         <h3 style="font-size:16.5px;font-weight:900;margin-bottom:8px">音频怎么用，才不抢家长的活</h3>
         <ul class="checklist">
-          <li><span class="ck">听</span><span><b>家长先听，孩子后听。</b>拿不准的词你先在 Raz-Kids 听一遍，再读给孩子听，音频是你的发音拐杖，不是替代你的人</span></li>
-          <li><span class="ck">翻</span><span><b>音频放着，纸书你翻。</b>用官方音频领读时孩子看的是纸书不是屏幕，你负责翻页、指图和做动作</span></li>
-          <li><span class="ck">停</span><span><b>听到熟词就暂停。</b>歌里或者音频里出现刚读过的词，暂停一下指指实物或者图，词在第二个场景里出现才算复习</span></li>
+          <li><span class="ck">听</span><span><b>家长先听，孩子后听。</b>拿不准的词你先在 Raz-Kids 听一遍，再读给孩子听。音频帮你校发音，领读还得你来</span></li>
+          <li><span class="ck">翻</span><span><b>音频放着，纸书你翻。</b>孩子看纸书，你负责翻页、指图和做动作，音频只出声</span></li>
+          <li><span class="ck">停</span><span><b>听到熟词就暂停。</b>音频里出现刚读过的词，暂停一下，指指实物或图。词在第二个场景里出现，才算复习到</span></li>
         </ul>
       </div>
       <div class="card">
         <h3 style="font-size:16.5px;font-weight:900;margin-bottom:8px">视频的三条规矩（2 岁+）</h3>
         <ul class="checklist">
-          <li><span class="ck">短</span><span><b>一次 1 到 2 首就停。</b>儿歌视频是磨耳朵和学动作的，不是放着看半小时的电视，短才有重复的意愿</span></li>
-          <li><span class="ck">陪</span><span><b>大人跟着一起做动作。</b>你坐旁边刷手机，视频就只是背景噪音，你站起来跟着扭，它才是互动课</span></li>
-          <li><span class="ck">源</span><span><b>只认官方频道和官网。</b>YouTube 在家里网络打不开，就用 Super Simple 官网、官方 App 和 British Council，不要去找网盘搬运版和来路不明的合集</span></li>
+          <li><span class="ck">短</span><span><b>一次 1 到 2 首就停。</b>别当电视放半小时。短，孩子才愿意重复看</span></li>
+          <li><span class="ck">陪</span><span><b>大人跟着一起做动作。</b>你坐旁边刷手机，它就是背景噪音</span></li>
+          <li><span class="ck">源</span><span><b>只认官方频道和官网。</b>YouTube 打不开就用 Super Simple 官网、官方 App 和 British Council，别找网盘搬运版</span></li>
         </ul>
       </div>
     </div>
@@ -893,8 +929,8 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
     <div class="level-btns" id="levelBtns"></div>
     <div class="level-detail" id="levelDetail"></div>
 
-    <div class="callout callout-teal advance"><b>升级信号，看这三个就够：</b>一是这一级的书翻开，他能自己指对大部分图和关键词；二是重复句型他能抢着接下半句；三是同一本书读第三遍开始走神嫌简单。三个里占两个，就可以试下一级。试读新级别如果明显抗拒、坐不住，退回来再读两周，不丢人，分级最忌硬推。</div>
-    <div class="callout callout-coral"><b>不用一级读完才升级。</b>每一级挑读六七成，核心句型和主题词都熟了就能往上走。剩下的书留着，升级后遇到瓶颈退回来当复习，正好。横向还可以搭其他分级或绘本换口味，RAZ 情节弱是公认的，靠它练语言，靠绘本养兴趣，两条腿走路。</div>
+    <div class="callout callout-teal advance"><b>升级看三个信号。</b>这一级的书翻开，他能自己指对大部分图和关键词。重复句型他能抢着接下半句。同一本书读第三遍开始走神嫌简单。占到两个，就可以试下一级。试读明显抗拒、坐不住，退回来再读两周，分级最忌硬推。</div>
+    <div class="callout callout-coral"><b>不用一级读完才升级。</b>每一级挑读六七成，核心句型和主题词熟了就能往上走。剩下的书留着，遇到瓶颈退回来当复习。也可以搭其他绘本换口味，RAZ 练语言，绘本养兴趣。</div>
   </section>
 
   <!-- WEEK -->
@@ -927,13 +963,13 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
     <details><summary>要不要指着字教他认字母、学拼读？</summary><div class="faq-body">AA 阶段不用。顺序一般是先有大量听力词汇，能听懂、爱听，三四岁后再上字母和自然拼读也不晚。<strong>过早抠认字，会把看图说话的乐趣挤掉。</strong>你读的时候手指可以自然地划过图和词，让他有个字在那里的印象，仅此而已。</div></details>
     <details><summary>读的时候要翻译成中文吗？</summary><div class="faq-body">不用逐词翻译，图本身就是翻译。实在怕他不懂，可以<strong>英文先行，中文补一句生活话</strong>，比如读完 apple，补一句“红红的苹果，你昨天吃过的”。这样英文和实物先连上，中文只是帮他确认，不会养成每个词都要等中文的习惯。</div></details>
     <details><summary>AA 读多久能升到 A？</summary><div class="faq-body">没有统一时间表，看孩子不看日历。参考信号是，常见主题（动物、食物、颜色、身体）的词<strong>大多能听词指对，翻书有主动性，能坐住读完 3 到 5 本</strong>，就可以拿 A 级的书试试。A 级开始是 <span class="en">I see a dog.</span> 这类重复整句，试读时他愿意跟、能接词，就说明接得住。</div></details>
-    <details><summary>只靠家长读够吗，还需要准备别的素材吗？</summary><div class="faq-body">够了。AA 阶段需要的就是<strong>纸书、家长领读，再加一点生活里的复现</strong>。发音拿不准时，用 Raz-Kids 官方音频先听一遍再读给孩子听。上面素材包里的主题清单和话术卡存好，每天拿起来就能读，不用再额外囤教具和练习册，这个年龄练的从来不是题。</div></details>
-    <details><summary>每天读这么少，进度会不会太慢？</summary><div class="faq-body">低幼阶段比的不是进度，是<strong>留存</strong>。一天读很多、词过耳就忘，不如一天 5 分钟、一批书读一周，词真进了脑子。判断快慢不看读到第几本，看两个信号，听词指认越来越快，以及书里的词开始在生活里被他认出来。这两个信号在出现，就一点都不慢。</div></details>
+    <details><summary>只靠家长读够吗，还需要准备别的素材吗？</summary><div class="faq-body">够了。AA 阶段要的就是<strong>纸书、家长领读，再加一点生活里的复现</strong>。发音拿不准，用 Raz-Kids 官方音频先听一遍再读给孩子听。主题清单和话术卡存好，每天拿起来就能读，不用再囤教具和练习册，这个年龄不用做题。</div></details>
+    <details><summary>每天读这么少，进度会不会太慢？</summary><div class="faq-body">低幼阶段看<strong>留存</strong>，不看进度。一天读很多、词过耳就忘，不如一天 5 分钟、一批书读一周。判断快慢看两个信号，听词指认越来越快，书里的词开始在生活里被他认出来。两个信号都在出现，就不慢。</div></details>
   </section>
 
   <footer>
-    <p><strong style="color:var(--ink)">最后一句总结：</strong>AA 阶段别盯着进度条。每天几分钟，你指着图慢慢读，他指一指、笑一笑、翻下一页，词就这么一个个进去了。等他开始抢着接你的下半句，分级阅读真正的门，才算推开。</p>
-    <p style="margin-top:10px">本指南基于 RAZ（Reading A-Z）公开的分级体系整理，级别册数为常见版本参考，不同版本略有差异。文中的话术、清单和安排都是陪学方法，可直接照着用，再按自己孩子的反应调整节奏。</p>
+    <p><strong style="color:var(--ink)">最后一句。</strong>AA 阶段别盯进度。每天几分钟，你指着图慢慢读，他指一指、笑一笑、翻下一页，词就进去了。等他开始抢着接你的下半句，就可以往 A 级试了。</p>
+    <p style="margin-top:10px">本指南按 RAZ 公开的分级体系整理，级别册数是常见版本参考，不同版本略有差异。话术、清单和安排都是陪学方法，照着用，再按孩子的反应调节奏。</p>
   </footer>
 
 </div></div>
@@ -956,9 +992,9 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
        {say:"Look, an apple.",note:"先指图，再读词。语速放慢，apple 稍微拖长一点。"},
        {say:"A red apple. Crunch, crunch!",note:"补一句颜色和拟声词，一边做咬苹果的动作，让他摸一摸图。"},
        {say:"Where is the apple?",note:"问“在哪里”让他指。指对了具体夸一句，指错了笑着带他的手点一下，不纠错。"},
-       {say:"（有真苹果就拿出来）",note:"有实物就递给他咬一口，图、词、味道一次连上，这一页就不用再读第二遍了。"}
+       {say:"（有真苹果就拿出来）",note:"有实物就递给他咬一口。图、词、味道连上，这一页不用再读第二遍。"}
      ],
-     tip:"示范要点：先图后词，英文先行，中文只补生活话。他不跟读，直接翻页。"},
+     tip:"示范要点。先图后词，英文先行，中文只补生活话。他不跟读，直接翻页。"},
     {pic:"🍌",word:"banana",zh:"香蕉",theme:"主题：Food 食物",
      steps:[
        {say:"Look, a banana.",note:"先指图再读词，手指沿着香蕉的弧线划一下，形状也一起记住。"},
@@ -966,7 +1002,7 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
        {say:"Yummy banana!",note:"做吃东西的满足表情。他笑了，这一页的目的就达到了。"},
        {say:"（联想到家里）",note:"可以指指厨房方向，家里有香蕉就去拿，没有也不必中断去找。"}
      ],
-     tip:"示范要点：动作是最好的翻译。peel、crunch 这类动词，演出来比解释一百遍都清楚。"},
+     tip:"示范要点。动作是最好的翻译。peel、crunch 这类动词，演出来比解释清楚。"},
     {pic:"🐶",word:"dog",zh:"小狗",theme:"主题：Animals 动物",
      steps:[
        {say:"Look, a dog.",note:"先指图再读词。"},
@@ -974,15 +1010,15 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
        {say:"Where is the dog?",note:"让他指。他如果学叫，说明词已经和声音连上了，比跟读单词还好。"},
        {say:"（出门指认）",note:"白天出门见到真狗，补一句 Look, a dog! 书里的词落到生活里，才算真记住。"}
      ],
-     tip:"示范要点：动物主题先行。叫声、动作都是天然的互动点，是 AA 里最容易读出乐趣的一类。"},
+     tip:"示范要点。动物主题先行。叫声、动作都是现成的互动点，AA 里最容易读出乐趣的一类。"},
     {pic:"🐱",word:"cat",zh:"小猫",theme:"主题：Animals 动物",
      steps:[
        {say:"Look, a cat.",note:"先指图再读词，手指可以顺着猫耳朵点一点。"},
        {say:"Meow, meow. A soft cat.",note:"学猫叫，做摸毛的动作，声音放轻一点，和 dog 那页形成对比。"},
-       {say:"Dog or cat?",note:"读过几遍之后可以翻回上一页二选一让他指，这是 AA 阶段最合适的“小考法”，只指不说。"},
+       {say:"Dog or cat?",note:"读过几遍后翻回上一页，二选一让他指。只指不说，这是 AA 最合适的考法。"},
        {say:"（不比较对错）",note:"指错了不说“不对”，说一句 The cat is here，把手带过去就行。"}
      ],
-     tip:"示范要点：复习不用单独安排，把学过的页互相翻着指，就是最好的复习。"},
+     tip:"示范要点。复习不用单独安排，把学过的页互相翻着指，就是复习。"},
     {pic:"🐦",word:"bird",zh:"小鸟",theme:"主题：Animals 动物",
      steps:[
        {say:"Look, a bird.",note:"先指图再读词。"},
@@ -990,7 +1026,7 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
        {say:"Up, up in the sky.",note:"手指往上指，顺带把 up 这个高频词混个耳熟，不用专门教。"},
        {say:"（窗边指认）",note:"在窗边看到鸟、听到鸟叫，都可以补这一句，场景对上了词就活了。"}
      ],
-     tip:"示范要点：一页顺带混一个动作词或方位词就够了，贪多孩子就跟不上了。"},
+     tip:"示范要点。一页顺带混一个动作词或方位词就够，贪多孩子跟不上。"},
     {pic:"🔴",word:"red",zh:"红色",theme:"主题：Colors 颜色",
      steps:[
        {say:"Red.",note:"颜色页没有实物主角，直接读词，手指在色块上画个圈。"},
@@ -998,7 +1034,7 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
        {say:"Where is red?",note:"合上书，指指屋里的红色，衣服、玩具、抱枕，让他找红色，找到一个夸一个。"},
        {say:"（找色游戏）",note:"这个找颜色的玩法可以脱离书玩一整天，是颜色主题最值的延伸。"}
      ],
-     tip:"示范要点：颜色和数字这类抽象词，靠在生活里反复指认学会，书只是个起点。"}
+     tip:"示范要点。颜色和数字这类抽象词，靠生活里反复指认学会，书只是个起点。"}
   ];
   var idx=0;
   var picEl=document.getElementById('bookPic'),wordEl=document.getElementById('bookWord'),zhEl=document.getElementById('bookZh'),
@@ -1254,33 +1290,33 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
   var CATZH={animal:'动物与自然',color:'颜色与数字',concept:'方位与概念',school:'学校',home:'家庭与日常',place:'地点与出行',season:'季节与节日',food:'食物',daily:'动作与运动'};
   var CATICON={animal:'🐾',color:'🎨',concept:'🧭',school:'🎒',home:'🏠',place:'🗺️',season:'🍂',food:'🍽️',daily:'🏃'};
   var AUX={
-   animal:{props:'无道具（动物玩偶更好）',scene:'客厅 · 公园 · 动物园',diff:'★☆☆ 入门',prep:'有同款动物玩偶就摆在书边，没有就空手读，叫声和动作都是现成的道具。',song:'Old MacDonald Had a Farm，在音视频入口里找',
-     intro:'动物是 AA 里最容易读出乐趣的一类，叫声、动作、大小对比都是天然的互动点。这类书不用追求一页不落读完，孩子对哪只动物有反应，就在哪一页多停一会儿，学叫、做动作、指部位都算学。',
-     watch:'叫声学得像不等于词记住了，隔天在别的书或生活里再遇上这只动物，看他还认不认得出图。认得出图、听词能指，才算真进去了。'},
-   color:{props:'对应颜色小物 / 积木数块',scene:'地垫 · 全屋找色',diff:'★☆☆ 入门',prep:'先把书名对应的颜色小物或要数的东西摆两三件在手边，读完马上能指、能数。',song:'I Can Sing a Rainbow 或 Five Little Ducks，在音视频入口里找',
-     intro:'颜色和数字都是抽象词，书上只能学会一半，另一半靠在生活里反复指认和点数。这类书的正文其实在合上书之后，找颜色、数台阶、数水果，都是它的延伸页。',
-     watch:'两种颜色或两个数字不要同一天一起教，先单个读熟、指认稳定，隔几天再放一起做二选一对比，一起上最容易混成一团。'},
-   concept:{props:'无道具（用家里家具）',scene:'全屋 · 躲猫猫时',diff:'★★☆ 进阶',prep:'不用备道具，读的时候直接拿沙发、床、桌子当教具，方位词必须落在真家具上。',song:'暂无专属配歌，读后直接玩躲猫猫复现',
-     intro:'方位和概念词看不见摸不着，只能靠身体位置去体会，读这类书就是在家里走着读。钻进去、爬上去、躲到下面，每读一个词就真做一次那个动作，位置变了词义就清楚了。',
-     watch:'相对的两个概念，比如 in 和 out、on 和 under，要分开先各读熟一本，再在同一个游戏里对比着玩，一开始就对着教容易两边都记混。'},
+   animal:{props:'无道具（动物玩偶更好）',scene:'客厅 · 公园 · 动物园',diff:'★☆☆ 入门',prep:'有同款动物玩偶就摆在书边，没有就空手读，叫声和动作就是道具。',song:'Old MacDonald Had a Farm，在音视频入口里找',
+     intro:'动物这类最好读，叫声、动作、大小对比都是现成的互动点。孩子对哪只动物有反应，就在那页多停一会儿，学叫、做动作、指部位都算学。不用一页不落读完。',
+     watch:'叫声学得像不算记住。隔天在别的书或生活里再遇上，看他还认不认得出图。认得出、听词能指，才算进去。'},
+   color:{props:'对应颜色小物 / 积木数块',scene:'地垫 · 全屋找色',diff:'★☆☆ 入门',prep:'颜色小物或要数的东西先摆两三件在手边，读完马上能指、能数。',song:'I Can Sing a Rainbow 或 Five Little Ducks，在音视频入口里找',
+     intro:'颜色和数字是抽象词，书上只学一半，另一半靠生活里反复指认和点数。合上书之后找颜色、数台阶、数水果，都是这本书的延伸页。',
+     watch:'两种颜色别同一天一起教。先单个读熟、指认稳了，隔几天再放一起做二选一，一起上容易混。'},
+   concept:{props:'无道具（用家里家具）',scene:'全屋 · 躲猫猫时',diff:'★★☆ 进阶',prep:'不用备道具，读的时候拿沙发、床、桌子当教具，方位词要落在真家具上。',song:'暂无专属配歌，读后直接玩躲猫猫复现',
+     intro:'方位词看不见摸不着，只能靠身体位置体会。这类书在家里走着读，钻进去、爬上去、躲到下面，每读一个词就真做一次，位置变了词义就清楚了。',
+     watch:'in 和 out、on 和 under 这类相对词，先各读熟一本，再在同一个游戏里对比着玩。一开始就对着教，容易两边记混。'},
    school:{props:'书包 / 文具（可无）',scene:'书桌 · 上学路上',diff:'★☆☆ 入门',prep:'把书包或一支铅笔放在手边，读到对应页就拿起来对一下。',song:'暂无专属配歌，用素材屏的万能话术卡读即可',
-     intro:'学校类讲的都是教室、文具、校车和午餐这些上学场景，孩子还没入园也完全能读，先混个耳熟和画面感。等真到了上学、参观幼儿园的时候，这些词会突然全部对上号。',
-     watch:'这类词在家里复现机会少，不用硬找场景，每天上学路上、收拾书包时顺口说一两个就够，攒的是长期耳熟，不追当周见效。'},
-   home:{props:'家里现成实物',scene:'对应生活场景里读',diff:'★☆☆ 入门',prep:'这本不要在书桌上读，搬到它讲的场景里读，厨房的书去厨房，洗澡的书去浴室边。',song:'暂无专属配歌，读完在场景里再指认一轮就是复习',
-     intro:'家庭日常类是全部书里复现成本最低的一类，因为它讲的厨房、洗澡、衣柜、家人，本来就是孩子每天生活的地方。这类书不用安排专门的阅读时间，走到哪个场景就翻哪本，读完顺手在场景里指认一轮。',
-     watch:'场景对上了就不要再坐回书桌重复读，容易把生活游戏读成上课。这类书的原则是场景里读一遍顶书桌上读三遍。'},
+     intro:'学校类讲教室、文具、校车和午餐。孩子还没入园也能读，先混个耳熟和画面感。真上学或参观幼儿园时，这些词会一下全对上号。',
+     watch:'这类词在家里复现机会少，不用硬找场景。上学路上、收拾书包时顺口说一两个就够，攒的是长期耳熟。'},
+   home:{props:'家里现成实物',scene:'对应生活场景里读',diff:'★☆☆ 入门',prep:'搬到这本书讲的场景里读，厨房的书去厨房，洗澡的书去浴室边。',song:'暂无专属配歌，读完在场景里再指认一轮就是复习',
+     intro:'家庭日常类复现成本最低，讲的厨房、洗澡、衣柜、家人都是孩子每天生活的地方。不用安排专门时间，走到哪个场景就翻哪本，读完顺手在场景里指认一轮。',
+     watch:'场景里读一遍顶书桌上三遍。读完就收，别再坐回书桌重复读，容易把生活游戏读成上课。'},
    place:{props:'无道具（窗边读更好）',scene:'窗边 · 出门时',diff:'★☆☆ 入门',prep:'能走到窗边或门口读最好，书里出现的车、街道、湖，尽量指窗外的真的。',song:'The Wheels on the Bus，在音视频入口里找（交通类通用）',
-     intro:'地点出行类讲的是街道、地铁、湖边、书店这些家门外的地方，读法是半读半看，书里指一页，窗外或路上找一页。这类书最适合出门前或刚回家时读，记忆和真实路线绑在一起。',
-     watch:'书里有的地方孩子可能还没去过，比如邮局、地铁，没去过就只混耳熟，不用讲流程细节，等真去的那天再把这本书翻出来读第二遍。'},
+     intro:'地点出行类讲街道、地铁、湖边、书店这些家门外的地方。读法是半读半看，书里指一页，窗外或路上找一页。出门前或刚回家时读最好，记忆和真实路线绑在一起。',
+     watch:'没去过的地方，比如邮局、地铁，只混耳熟，不用讲流程。真去的那天，再把这本书翻出来读第二遍。'},
    season:{props:'无道具（看窗外）',scene:'窗边 · 对应季节',diff:'★☆☆ 入门',prep:'先一起看一眼窗外今天的天气和季节，再翻书对页，今天对得上的页先读。',song:'按季节选儿歌，晴天 Mr. Golden Sun、雨天 Rain Rain Go Away',
-     intro:'季节节日类和时间绑得最紧，什么季节读什么书、什么节日读什么书，书和窗外对上了词才有意义。不对季的页跳过不读完全没问题，等季节到了再回来读，那时候孩子自己就能对上。',
-     watch:'节日类里有些是孩子还没经历过的西方节日，只认里面具体的词，花、礼物、蜡烛，不用解释节日来历，这个年龄讲了也记不住。'},
+     intro:'季节节日类跟时间绑得最紧。什么季节读什么书，书和窗外对上了，词才有意义。不对季的页跳过没关系，等季节到了再回来读。',
+     watch:'没经历过的西方节日，只认里面具体的词，花、礼物、蜡烛，不用讲节日来历，这个年龄讲了也记不住。'},
    food:{props:'同款真食物 1 样',scene:'餐桌 · 厨房 · 超市',diff:'★☆☆ 入门',prep:'备一样书里出现的真食物，读到那页就摸一摸、闻一闻、尝一口。',song:'Apples and Bananas，在 Super Simple 官方频道搜',
-     intro:'食物类是 AA 里复现最容易的一类，图、词、味道可以一次连上，读完当天吃饭、加餐、逛超市都是复习。这类书的读法不在书桌上完成，备一样真食物，读到那页就真的摸一摸、尝一口。',
-     watch:'不要为了读一页专门买一堆食材，家里今天有什么就读到哪页，没有的页指图跳过。食物书读的是当天这顿饭，不是备货清单。'},
+     intro:'食物类复现最容易，图、词、味道一次连上。读完当天吃饭、加餐、逛超市都是复习。备一样真食物，读到那页就摸一摸、尝一口。',
+     watch:'别为了读一页专门买一堆食材。家里今天有什么就读到哪页，没有的页指图跳过。'},
    daily:{props:'无道具（要一点空地）',scene:'客厅空地 · 公园',diff:'★★☆ 进阶',prep:'把脚边空出来，这类书读一页动一页，大人先示范动作，他跟不跟都继续。',song:'Walking Walking，在 Super Simple 官方频道搜',
-     intro:'动作运动类不能坐着读完，读一页动一页，书和身体轮着来。这类书里的动词是靠肌肉记住的，跑过、跳过、扔过的词，隔几周都忘不掉，也是检验前面动作词有没有真学会的总复习场。',
-     watch:'动作类容易越玩越兴奋，收尾留一个安静的口令或动作把节奏压下来再合书，别在最高点戛然而止，孩子缓不过来。'}
+     intro:'动作运动类不能坐着读，读一页动一页。动词靠肌肉记，跑过、跳过、扔过的词，隔几周都忘不掉。',
+     watch:'动作类容易越玩越兴奋。收尾留一个安静的口令或动作，把节奏压下来再合书，别在最高点突然停。'}
   };
   var SRC={0:'官方已核 · 2013 官方书目',1:'待核 · 已查官方源未核到',2:'官方已核 · Raz-Plus 技能表',3:'官方已核 · Raz-Plus 对照表',4:'官方已核 · 官方相关性表',5:'官方已核 · Reading A-Z 官方单册页'};
   var CATCOVER={animal:['#DDF0DC','#1E5B23'],color:['#FFE3C2','#7A3E00'],concept:['#DCE9FF','#1D3FAE'],school:['#FFE9A8','#6B4E00'],home:['#FFD9D2','#7C2415'],place:['#CFF3EC','#0B5546'],season:['#F3DFF7','#5B2A86'],food:['#FFE1EC','#7E1F45'],daily:['#DFF3FF','#0F4C75']};
@@ -1313,25 +1349,19 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
       var a=AUX[b[2]],ws=words(b),cv=cov(b[2]);
       var btn=document.createElement('button');btn.type='button';btn.className='aa-card'+(i===sel?' sel':'');
       var cover=document.createElement('div');cover.className='aa-cover';cover.style.background=cv[0];cover.style.color=cv[1];
-      var num=document.createElement('span');num.className='aa-num';num.textContent=aaNum(i);cover.appendChild(num);
       var letter=document.createElement('span');letter.className='aa-letter';letter.textContent=aaLetter(b[0]);cover.appendChild(letter);
       var cic=document.createElement('span');cic.className='aa-cicon';cic.textContent=CATICON[b[2]];cover.appendChild(cic);
       btn.appendChild(cover);
       var bodyEl=document.createElement('div');bodyEl.className='aa-body';
-      var t=document.createElement('div');t.className='aa-title';t.textContent=b[0];bodyEl.appendChild(t);
-      var sub=document.createElement('div');sub.className='aa-sub';
-      var zh=document.createElement('span');zh.className='aa-zh';zh.textContent=b[1];sub.appendChild(zh);
-      var badge=document.createElement('span');badge.className='aa-badge '+(b[4]===1?'wait':'ok');badge.textContent=(b[4]===1?'待核':'✓ 官方已核');sub.appendChild(badge);
-      bodyEl.appendChild(sub);
+      var t=document.createElement('div');t.className='aa-title';t.textContent=b[0];
+      var zhInline=document.createElement('span');zhInline.className='aa-title-zh';zhInline.textContent=b[1];t.appendChild(zhInline);
+      bodyEl.appendChild(t);
       var tag=document.createElement('span');tag.className='bk-tag';tag.textContent='# '+b[3];bodyEl.appendChild(tag);
-      var g=document.createElement('div');g.style.cssText='font-size:12.5px;color:var(--muted);line-height:1.55;margin-top:6px';g.textContent='核心词 '+ws.length+' 个，先认 '+ws.slice(0,3).join('、')+'，其余混耳熟。';bodyEl.appendChild(g);
-      var aux=document.createElement('div');aux.className='bk-aux';
-      [['主题',CATZH[b[2]]],['核心词',ws.slice(0,4).join(' · ')],['时长页数','约 2 分钟 · 约 10 页'],['道具',a.props],['场景',a.scene],['难度',a.diff]].forEach(function(r){
-        var row=document.createElement('div');var kb=document.createElement('b');kb.textContent=r[0];row.appendChild(kb);
-        var sp=document.createElement('span');if(r[0]==='核心词')sp.className='words';sp.textContent=r[1];row.appendChild(sp);aux.appendChild(row);
-      });
-      bodyEl.appendChild(aux);
-      var src=document.createElement('div');src.className='aa-src';src.textContent='出处：'+SRC[b[4]];bodyEl.appendChild(src);
+      var wordsEl=document.createElement('div');wordsEl.className='aa-words';
+      var wl=document.createElement('span');wl.className='aa-words-label';wl.textContent='核心词 · 共 '+ws.length+' 个';wordsEl.appendChild(wl);
+      wordsEl.appendChild(document.createTextNode(ws.slice(0,4).join(' · ')+(ws.length>4?' …':'')));
+      bodyEl.appendChild(wordsEl);
+      var meta=document.createElement('div');meta.className='aa-meta';meta.textContent=aaNum(i)+' · '+CATZH[b[2]]+' · 约 10 页 · 约 2 分钟';bodyEl.appendChild(meta);
       btn.appendChild(bodyEl);
       btn.addEventListener('click',function(){sel=i;render();renderDetail();listView.hidden=true;detailView.hidden=false;var sc=document.querySelector('.screen[data-panel="books"]');if(sc)sc.scrollTop=0;});
       grid.appendChild(btn);
@@ -1352,51 +1382,51 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
   function base(w){return w.replace(/s$/,'');}
   function guideFor(w,b,i){
     var cat=b[2],title=b[0],tl=title.toLowerCase(),zh=zhOf(w);
-    var tier=i<3?'第一梯队，这个词这轮要练到听词能指对：':'混耳熟，这个词这轮只听不考，指错不纠：';
+    var tier=i<3?'第一梯队，先练到听词能指对。':'混耳熟，只听不考，指错不纠。';
     if(cat==='color'&&NUMW[tl]&&!NUMW[w]){
-      return {say:cap(tl)+' '+w+'.',act:tier+'伸食指带他一起点数图里的'+(zh||w)+'，一个点一下，语速跟上手指数的速度，点到最后一个加重语气说 '+cap(tl)+'! 再问一句 How many? 不等他答，你先自答，把数字和数量在他脑子里绑死。'};
+      return {say:cap(tl)+' '+w+'.',act:tier+'伸食指带他一起点数图里的'+(zh||w)+'，一个点一下。点到最后一个加重语气说 '+cap(tl)+'! 再问 How many? 不等他答，你先自答。数字和数量要绑在一起记。'};
     }
     if(NUMW[w]){
-      return {say:cap(w)+'!',act:tier+'伸出 '+NUMW[w]+' 根手指（不够就加上他的小手凑），一根一根点着数给他看，再让他摸一摸你的手指。数字词不指图，指数手指和身边的小东西最实在。'};
+      return {say:cap(w)+'!',act:tier+'伸出 '+NUMW[w]+' 根手指，不够就加上他的小手凑。一根一根点着数给他看，再让他摸摸你的手指。数字词指数手指和身边小东西，比指图实在。'};
     }
     if(COLORW.indexOf(w)>-1){
-      return {say:cap(w)+'!',act:tier+'读完先别翻页，合上书在屋里找这个颜色，衣服、玩具、抱枕都行，他找到一个你说一次 '+w+'，找到三个就收。颜色词是在屋里学会的，书只是个发令枪。'};
+      return {say:cap(w)+'!',act:tier+'读完别翻页，合上书在屋里找这个颜色。衣服、玩具、抱枕都行，他找到一个你说一次 '+w+'，找到三个就收。颜色词在屋里学会，书只管开头。'};
     }
     if(SOUND[base(w)]||SOUND[w]){
       var snd=SOUND[base(w)]||SOUND[w];
-      return {say:'Look, '+art(base(w))+' '+w+'. '+snd,act:tier+'先指图读词，紧接着学一声叫，他跟不跟都行，你叫得越像他越爱听。下一遍把叫声停在半句让他接，接得上说明词和声音已经连上了。再问 Where is the '+base(w)+'? 让他指，指对具体夸。'};
+      return {say:'Look, '+art(base(w))+' '+w+'. '+snd,act:tier+'先指图读词，紧接着学一声叫。你叫得越像他越爱听。下一遍把叫声停在半句让他接。再问 Where is the '+base(w)+'? 让他指，指对具体夸。'};
     }
     if(PEOPLE[w]){
       var fam=['mother','father','brother','sister','grandfather','grandmother'].indexOf(w)>-1;
       var psay=fam?('This is my '+w+'.'):(w==='me'?'Look, me!':(w==='baby'?'Look, a baby.':(w==='girl'?'Look, a girl.':'Look, '+w+'!')));
-      return {say:psay,act:tier+PEOPLE[w]+'，指完图再指真人或照片，图和人对上这个词才算落地。读的时候语气带点亲昵，这个词以后在生活里天天要用。'};
+      return {say:psay,act:tier+PEOPLE[w]+'，指完图再指真人或照片，图和人对上才算落地。语气带点亲昵，这个词生活里天天要用。'};
     }
     if(cat==='food'){
-      return {say:'Look, '+art(base(w))+' '+w+'. Yummy!',act:tier+'做闻一闻、尝一口的动作，表情夸张一点。家里今天正好有'+(zh||'这样食物')+'就拿真的摸一摸、尝一口，没有就只指图，别为了一个词专门跑一趟超市。吃饭、加餐时再遇上，当场补一句这个词。'};
+      return {say:'Look, '+art(base(w))+' '+w+'. Yummy!',act:tier+'做闻一闻、尝一口的动作，表情夸张点。家里有'+(zh||'这样食物')+'就拿真的摸一摸、尝一口，没有就指图，别为一个词跑一趟超市。吃饭时再遇上，当场补一句。'};
     }
     if(cat==='concept'){
       var isConcept=['in','out','on','under','over','off','big','little'].indexOf(w)>-1;
       if(isConcept){
-        return {say:'Look, '+w+'!',act:tier+'这个词别坐着读，拿家里的真家具当场做给他看，你钻进去、爬上去、躲到下面、比一比大小，他看一遍位置关系比听十遍解释都清楚。做完让他也试一次，他做到哪个位置你就说一次 '+w+'。'};
+        return {say:'Look, '+w+'!',act:tier+'别坐着读。拿真家具当场做给他看，钻进去、爬上去、躲到下面、比大小，看一遍位置关系就懂。做完让他试一次，他做到哪个位置，你就说一次 '+w+'。'};
       }
-      return {say:'Look, '+art(base(w))+' '+w+'.',act:tier+'这一页的主角是书名里的方位词 '+tl+'，'+(zh||w)+' 只是被摆来摆去的道具，指图认个脸熟就够，力气别花在它身上。读法是指着图把关系说出来，再拿家里的同款东西照着图摆一次那个位置，他看懂关系，这页就过。'};
+      return {say:'Look, '+art(base(w))+' '+w+'.',act:tier+'这页主角是书名里的方位词 '+tl+'，'+(zh||w)+' 只是道具，指图认个脸熟就行。指着图把关系说出来，再拿家里的同款东西照着摆一次，他看懂关系就过。'};
     }
     if(cat==='color'&&COLORW.indexOf(tl)>-1&&COLORW.indexOf(w)===-1){
-      return {say:cap(tl)+' '+w+'.',act:tier+'先说颜色再说东西，手指先点图里的颜色，再点东西本身，顺序别反。读完合上书，指着屋里同颜色的真东西再说一遍这个组合，颜色词要在不同的东西上反复出现，才算真学会。'};
+      return {say:cap(tl)+' '+w+'.',act:tier+'先说颜色再说东西，手指先点颜色，再点东西，顺序别反。读完合上书，指屋里同颜色的真东西再说一遍。颜色词在不同东西上反复出现，才算学会。'};
     }
     if(cat==='daily'){
-      return {say:'Look! '+cap(w)+'!',act:tier+'读完这一页你先做一遍这个动作，慢动作，边做边再说一次词。他跟做就一起做，不跟就你自己做完笑着翻页，动词是靠眼睛看动作记住的，不靠解释。'};
+      return {say:'Look! '+cap(w)+'!',act:tier+'读完这页你先做一遍这个动作，慢动作，边做边再说一次词。他跟做就一起，不跟就自己做完笑着翻页。动词靠看动作记住，不靠解释。'};
     }
     if(cat==='animal'){
-      return {say:'Look, '+art(base(w))+' '+w+'.',act:tier+'指图读词，再用手比划它的样子，大象甩鼻子、长颈鹿伸长脖子、螃蟹横着走，比划得越具体他记得越牢。问 Where is the '+base(w)+'? 让他指，指对就夸他找到了。'};
+      return {say:'Look, '+art(base(w))+' '+w+'.',act:tier+'指图读词，再用手比划它的样子，大象甩鼻子、长颈鹿伸长脖子、螃蟹横着走。比划得越具体记得越牢。再问 Where is the '+base(w)+'? 让他指，指对就夸。'};
     }
     if(cat==='season'){
-      return {say:'Look, '+art(base(w))+' '+w+'.',act:tier+'指图读完，带他看一眼窗外或者指指家里对应的东西，今天对得上就多停一会儿，对不上（比如夏天读 snow）只混个耳熟就翻页，等季节到了再回来读这一页。'};
+      return {say:'Look, '+art(base(w))+' '+w+'.',act:tier+'指图读完，带他看一眼窗外，或指指家里对应的东西。对得上就多停一会儿，对不上（比如夏天读 snow）混个耳熟就翻页，季节到了再回来读。'};
     }
     var FALLBACK=[
-      {say:'Look, '+art(base(w))+' '+w+'.',act:tier+'先指图再读词，词稍微拖长，说完停两秒等他看。家里有对应的真东西就一手举实物一手指图来回对一次，没有就指图翻页，不中断去找。'},
-      {say:'I see '+art(base(w))+' '+w+'.',act:tier+'手指沿着图慢慢划过去，语速放慢，让他的眼睛跟上你的手。再问 Where is the '+base(w)+'? 让他指，指对具体夸，指错笑着把他的手带过去，不说不对。'},
-      {say:'This is '+art(base(w))+' '+w+'.',act:tier+'读完把这个词和他自己的东西连一句，比如他的同款玩具、他穿的同款衣服，连回他身上的东西记得最牢。连不上就只读词，不硬凑。'}
+      {say:'Look, '+art(base(w))+' '+w+'.',act:tier+'先指图再读词，词拖长一点，说完停两秒等他看。家里有真东西就举起来跟图对一次，没有就指图翻页，别中断去找。'},
+      {say:'I see '+art(base(w))+' '+w+'.',act:tier+'手指沿着图慢慢划，语速放慢，让他的眼睛跟上你的手。再问 Where is the '+base(w)+'? 让他指。指对具体夸，指错笑着把他的手带过去，别说不对。'},
+      {say:'This is '+art(base(w))+' '+w+'.',act:tier+'读完把词跟他自己的东西连一句，同款玩具、同款衣服都行。连回他身上的东西记得最牢，连不上就只读词，不硬凑。'}
     ];
     return FALLBACK[i%FALLBACK.length];
   }
@@ -1417,22 +1447,22 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
     });
     detailEl.appendChild(head);
     var intro=document.createElement('div');intro.className='bk-goal';intro.style.background='var(--surface2)';
-    intro.innerHTML='<b>本册介绍：</b>';intro.appendChild(document.createTextNode('《'+b[0]+'》是 AA 级第 '+(sel+1)+' 本，归在「'+CATZH[b[2]]+'」主题里，一句话概括就是'+b[3]+'。全书约 10 页，一页一个词，词表共 '+ws.length+' 个核心词：'+ws.join('、')+'。这些词不是散着排的，是围着同一个生活场景成串出现的，孩子读完记住的应该是一整个场景，而不是孤零零几个单词。'+a.intro+'难度标为'+a.diff+'，建议在'+a.scene+'读，单次约 2 分钟，读到孩子走开就停，不用读满。'));
+    intro.innerHTML='<b>本册介绍。</b>';intro.appendChild(document.createTextNode('《'+b[0]+'》是 AA 级第 '+(sel+1)+' 本，主题是「'+CATZH[b[2]]+'」，讲的是'+b[3]+'。全书约 10 页，一页一个词，共 '+ws.length+' 个核心词，'+ws.join('、')+'。'+a.intro+'难度'+a.diff+'，在'+a.scene+'读，单次约 2 分钟，孩子走开就停。'));
     detailEl.appendChild(intro);
     var goal=document.createElement('div');goal.className='bk-goal';
-    goal.innerHTML='<b>这本只抓一件事：</b>';goal.appendChild(document.createTextNode('围绕「'+b[1]+'」成串认词，先认 '+ws.slice(0,3).join('、')+'，这三个是这本的第一梯队，听到能指图、指实物就算过；剩下的 '+Math.max(ws.length-3,0)+' 个词这一轮只混耳熟，你读他听，不提问不考。等第一梯队指认稳定了，再把后面的词一个个提上来，不用一本书一次吃完。'+(b[4]===1?'这本已查过 2013 官方书目、Raz-Plus 官方技能表、官方对照表、相关性表与官方单册页，尚未逐本核到，保留待核，领读要点按主题先行给，书名请以官方账号里查到的为准。':'')));
+    goal.innerHTML='<b>这本先认三个词。</b>';goal.appendChild(document.createTextNode('先认 '+ws.slice(0,3).join('、')+'，听到能指图、指实物就算过。剩下 '+Math.max(ws.length-3,0)+' 个词只混耳熟，你读他听，不提问不考。第一梯队稳了，再把后面的词一个个加上。'+(b[4]===1?'这本还没在官方源里逐本核到，先标待核，书名以官方账号里查到的为准。':'')));
     detailEl.appendChild(goal);
     if(b[0]==='Nine'||b[0]==='Ten'){
       var isNine=b[0]==='Nine';
       var mech=document.createElement('div');mech.className='bk-goal';mech.style.background='var(--amber-light)';
-      mech.innerHTML='<b>这本有个找数字的小机关（官方设计）：</b>';
-      mech.appendChild(document.createTextNode('按 Reading A-Z 官方单册页的介绍，'+(isNine?'《Nine》每一页的图里都藏着一个数字 9，文案是九只一组的农场动物（Nine cows. Nine pigs. 这样一句一页）':'《Ten》每一页的图里都藏着一个数字 10，文案是十个一组的蔬果（Ten apples. Ten lemons. 这样一句一页）')+'。读的时候别急着翻页，先一起在图里找藏着的 '+(isNine?'9':'10')+'，找到喊一声 Found it! 再读这一页的词，找数字这一步本身就是最好的点数练习。词表这次也按官方页补齐了，'+(isNine?'Nine 共 9 个词，多出来的 sheep 原先漏收':'Ten 共 9 个词，多出来的 tomatoes 原先漏收')+'。'));
+      mech.innerHTML='<b>先找藏起来的数字（官方设计）。</b>';
+      mech.appendChild(document.createTextNode((isNine?'《Nine》每页图里都藏着一个 9，文案是九个一组的农场动物，一句一页（Nine cows. Nine pigs.）':'《Ten》每页图里都藏着一个 10，文案是十个一组的蔬果，一句一页（Ten apples. Ten lemons.）')+'读的时候先一起找藏着的 '+(isNine?'9':'10')+'，找到喊一声 Found it! 再读这页的词，找数字就是点数练习。词表按官方页补齐，共 9 个词，含原先漏收的 '+(isNine?'sheep':'tomatoes')+'。'));
       detailEl.appendChild(mech);
     }
     var cols=document.createElement('div');cols.className='bk-cols';
     var left=document.createElement('div');
     var lh=document.createElement('h4');lh.style.cssText='margin:0 0 4px;font-size:15px;font-weight:900';lh.textContent='逐词领读（每个词配中文、专属话术和动作，词序按这本的 AA 词汇表，页序不同照词对号）';left.appendChild(lh);
-    var lnote=document.createElement('p');lnote.style.cssText='font-size:12.5px;color:var(--muted);line-height:1.6;margin:0 0 6px';lnote.textContent='下面的英文句是家长领读话术，不是原书原文照录，照着念就行。前 3 个词是第一梯队，后面的只混耳熟。';left.appendChild(lnote);
+    var lnote=document.createElement('p');lnote.style.cssText='font-size:12.5px;color:var(--muted);line-height:1.6;margin:0 0 6px';lnote.textContent='英文句是家长领读话术，照着念就行，原书原文不在这里。前 3 个词先认，后面的混耳熟。';left.appendChild(lnote);
     var ol=document.createElement('ol');ol.className='bk-pages';
     ws.forEach(function(w,i){
       var g=guideFor(w,b,i),zh=zhOf(w);
@@ -1451,11 +1481,11 @@ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bo
     var side=document.createElement('div');side.className='bk-side';
     var sibs=[];AA.forEach(function(x,i){if(x[2]===b[2]&&i!==sel&&sibs.length<3)sibs.push(aaNum(i)+' '+x[0]);});
     [['prep','读前准备',a.prep],
-     ['game','读后 5 分钟游戏','合上书做指认：你说 '+ws.slice(0,3).join('、')+' 里的一个词，他指图、指实物或做动作，只指不说，连玩三轮就收。玩的时候把顺序打乱，别按书里的页序问，能乱序指对才是真记住。'],
-     ['life','生活复现点','在'+a.scene+'遇到书里的东西，当场补一句英文词。一天遇上两次，这本就不用再专门复习。复现只补词不补课，路过说一句就走，别停下来把整本再讲一遍。'],
+     ['game','读后 5 分钟游戏','合上书指认。你说 '+ws.slice(0,3).join('、')+' 里的一个词，他指图、指实物或做动作，只指不说，玩三轮就收。顺序打乱着问，能乱序指对才是真记住。'],
+     ['life','生活复现点','在'+a.scene+'遇到书里的东西，当场补一句英文词。一天遇上两次，这本就不用再专门复习。路过说一句就走，别停下来重讲一遍。'],
      ['song','配一首歌',a.song],
      ['passb','卡点提醒',a.watch],
-     ['game','连着读这几本','同主题的词要成串出现才记得牢。这本读熟后，接着读 '+sibs.join('；')+'，同一个主题的词在不同书里再遇一遍，等于把复习藏进了新书里。']].forEach(function(box){
+     ['game','连着读这几本','同主题连着读，词会在不同书里再遇一遍，复习就藏在新书里。这本读熟后接着读 '+sibs.join('；')+'。']].forEach(function(box){
       var d=document.createElement('div');d.className='bk-box '+box[0];
       var bh=document.createElement('h4');bh.textContent=box[1];d.appendChild(bh);
       var bp=document.createElement('p');bp.textContent=box[2];d.appendChild(bp);side.appendChild(d);
